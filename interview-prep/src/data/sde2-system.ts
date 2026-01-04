@@ -1,6 +1,8 @@
+import type { Section } from './types';
+
 // SDE2 System Design, LLD, Concurrency, CS Fundamentals, Behavioral
 
-export const sde2SystemSections = [
+export const sde2SystemSections: Section[] = [
     {
         id: '2.1',
         name: 'System Design Fundamentals',
@@ -171,7 +173,7 @@ export const sde2SystemSections = [
     }
 ];
 
-export const sde2LldSections = [
+export const sde2LldSections: Section[] = [
     {
         id: '3.1',
         name: 'OO Design Principles',
@@ -286,7 +288,7 @@ export const sde2LldSections = [
     }
 ];
 
-export const sde2ConcurrencySections = [
+export const sde2ConcurrencySections: Section[] = [
     {
         id: '4.1',
         name: 'Concurrency Fundamentals',
@@ -391,7 +393,7 @@ export const sde2ConcurrencySections = [
     }
 ];
 
-export const sde2CsFundSections = [
+export const sde2CsFundSections: Section[] = [
     {
         id: '5.1',
         name: 'Operating Systems',
@@ -443,7 +445,7 @@ export const sde2CsFundSections = [
     }
 ];
 
-export const sde2BehavioralSections = [
+export const sde2BehavioralSections: Section[] = [
     {
         id: '6.1',
         name: 'STAR Method (Advanced)',

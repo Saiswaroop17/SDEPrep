@@ -1,5 +1,7 @@
+import type { Section } from './types';
+
 // SDE2 Advanced Data Structures & Algorithms
-export const sde2DsaSections = [
+export const sde2DsaSections: Section[] = [
     {
         id: '1.1',
         name: 'Advanced Data Structures',
