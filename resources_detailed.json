@@ -1,0 +1,1267 @@
+{
+    "meta": {
+        "version": "1.0",
+        "lastUpdated": "2026-01-04",
+        "description": "Flattened hierarchical resources for FAANG interview prep"
+    },
+    "resources": {
+        "dsa_practice": {
+            "neetcode_150": {
+                "name": "NeetCode 150",
+                "type": "problem_list",
+                "source": "neetcode.io",
+                "totalProblems": 150,
+                "categories": {
+                    "arrays_hashing": {
+                        "name": "Arrays & Hashing",
+                        "problems": [
+                            "Contains Duplicate",
+                            "Valid Anagram",
+                            "Two Sum",
+                            "Group Anagrams",
+                            "Top K Frequent Elements",
+                            "Product of Array Except Self",
+                            "Valid Sudoku",
+                            "Encode and Decode Strings",
+                            "Longest Consecutive Sequence"
+                        ]
+                    },
+                    "two_pointers": {
+                        "name": "Two Pointers",
+                        "problems": [
+                            "Valid Palindrome",
+                            "Two Sum II",
+                            "3Sum",
+                            "Container With Most Water",
+                            "Trapping Rain Water"
+                        ]
+                    },
+                    "sliding_window": {
+                        "name": "Sliding Window",
+                        "problems": [
+                            "Best Time to Buy and Sell Stock",
+                            "Longest Substring Without Repeating Characters",
+                            "Longest Repeating Character Replacement",
+                            "Permutation in String",
+                            "Minimum Window Substring",
+                            "Sliding Window Maximum"
+                        ]
+                    },
+                    "stack": {
+                        "name": "Stack",
+                        "problems": [
+                            "Valid Parentheses",
+                            "Min Stack",
+                            "Evaluate Reverse Polish Notation",
+                            "Generate Parentheses",
+                            "Daily Temperatures",
+                            "Car Fleet",
+                            "Largest Rectangle in Histogram"
+                        ]
+                    },
+                    "binary_search": {
+                        "name": "Binary Search",
+                        "problems": [
+                            "Binary Search",
+                            "Search a 2D Matrix",
+                            "Koko Eating Bananas",
+                            "Find Minimum in Rotated Sorted Array",
+                            "Search in Rotated Sorted Array",
+                            "Time Based Key-Value Store",
+                            "Median of Two Sorted Arrays"
+                        ]
+                    },
+                    "linked_list": {
+                        "name": "Linked List",
+                        "problems": [
+                            "Reverse Linked List",
+                            "Merge Two Sorted Lists",
+                            "Reorder List",
+                            "Remove Nth Node From End of List",
+                            "Copy List with Random Pointer",
+                            "Add Two Numbers",
+                            "Linked List Cycle",
+                            "Find the Duplicate Number",
+                            "LRU Cache",
+                            "Merge K Sorted Lists",
+                            "Reverse Nodes in K-Group"
+                        ]
+                    },
+                    "trees": {
+                        "name": "Trees",
+                        "problems": [
+                            "Invert Binary Tree",
+                            "Maximum Depth of Binary Tree",
+                            "Diameter of Binary Tree",
+                            "Balanced Binary Tree",
+                            "Same Tree",
+                            "Subtree of Another Tree",
+                            "Lowest Common Ancestor of a BST",
+                            "Binary Tree Level Order Traversal",
+                            "Binary Tree Right Side View",
+                            "Count Good Nodes in Binary Tree",
+                            "Validate Binary Search Tree",
+                            "Kth Smallest Element in a BST",
+                            "Construct Binary Tree from Preorder and Inorder Traversal",
+                            "Binary Tree Maximum Path Sum",
+                            "Serialize and Deserialize Binary Tree"
+                        ]
+                    },
+                    "heap": {
+                        "name": "Heap / Priority Queue",
+                        "problems": [
+                            "Kth Largest Element in a Stream",
+                            "Last Stone Weight",
+                            "K Closest Points to Origin",
+                            "Kth Largest Element in an Array",
+                            "Task Scheduler",
+                            "Design Twitter",
+                            "Find Median from Data Stream"
+                        ]
+                    },
+                    "backtracking": {
+                        "name": "Backtracking",
+                        "problems": [
+                            "Subsets",
+                            "Combination Sum",
+                            "Permutations",
+                            "Subsets II",
+                            "Combination Sum II",
+                            "Word Search",
+                            "Palindrome Partitioning",
+                            "Letter Combinations of a Phone Number",
+                            "N-Queens"
+                        ]
+                    },
+                    "tries": {
+                        "name": "Tries",
+                        "problems": [
+                            "Implement Trie (Prefix Tree)",
+                            "Design Add and Search Words Data Structure",
+                            "Word Search II"
+                        ]
+                    },
+                    "graphs": {
+                        "name": "Graphs",
+                        "problems": [
+                            "Number of Islands",
+                            "Clone Graph",
+                            "Max Area of Island",
+                            "Pacific Atlantic Water Flow",
+                            "Surrounded Regions",
+                            "Rotting Oranges",
+                            "Walls and Gates",
+                            "Course Schedule",
+                            "Course Schedule II",
+                            "Redundant Connection",
+                            "Number of Connected Components in an Undirected Graph",
+                            "Graph Valid Tree"
+                        ]
+                    },
+                    "advanced_graphs": {
+                        "name": "Advanced Graphs",
+                        "problems": [
+                            "Reconstruct Itinerary",
+                            "Min Cost to Connect All Points",
+                            "Network Delay Time",
+                            "Swim in Rising Water",
+                            "Alien Dictionary",
+                            "Cheapest Flights Within K Stops"
+                        ]
+                    },
+                    "dp_1d": {
+                        "name": "1-D Dynamic Programming",
+                        "problems": [
+                            "Climbing Stairs",
+                            "Min Cost Climbing Stairs",
+                            "House Robber",
+                            "House Robber II",
+                            "Longest Palindromic Substring",
+                            "Palindromic Substrings",
+                            "Decode Ways",
+                            "Coin Change",
+                            "Maximum Product Subarray",
+                            "Word Break",
+                            "Longest Increasing Subsequence",
+                            "Partition Equal Subset Sum"
+                        ]
+                    },
+                    "dp_2d": {
+                        "name": "2-D Dynamic Programming",
+                        "problems": [
+                            "Unique Paths",
+                            "Longest Common Subsequence",
+                            "Best Time to Buy and Sell Stock with Cooldown",
+                            "Coin Change II",
+                            "Target Sum",
+                            "Interleaving String",
+                            "Longest Increasing Path in a Matrix",
+                            "Distinct Subsequences",
+                            "Edit Distance",
+                            "Burst Balloons",
+                            "Regular Expression Matching"
+                        ]
+                    },
+                    "greedy": {
+                        "name": "Greedy",
+                        "problems": [
+                            "Maximum Subarray",
+                            "Jump Game",
+                            "Jump Game II",
+                            "Gas Station",
+                            "Hand of Straights",
+                            "Merge Triplets to Form Target Triplet",
+                            "Partition Labels",
+                            "Valid Parenthesis String"
+                        ]
+                    },
+                    "intervals": {
+                        "name": "Intervals",
+                        "problems": [
+                            "Insert Interval",
+                            "Merge Intervals",
+                            "Non-overlapping Intervals",
+                            "Meeting Rooms",
+                            "Meeting Rooms II",
+                            "Minimum Interval to Include Each Query"
+                        ]
+                    },
+                    "math_geometry": {
+                        "name": "Math & Geometry",
+                        "problems": [
+                            "Rotate Image",
+                            "Spiral Matrix",
+                            "Set Matrix Zeroes",
+                            "Happy Number",
+                            "Plus One",
+                            "Pow(x, n)",
+                            "Multiply Strings",
+                            "Detect Squares"
+                        ]
+                    },
+                    "bit_manipulation": {
+                        "name": "Bit Manipulation",
+                        "problems": [
+                            "Single Number",
+                            "Number of 1 Bits",
+                            "Counting Bits",
+                            "Reverse Bits",
+                            "Missing Number",
+                            "Sum of Two Integers",
+                            "Reverse Integer"
+                        ]
+                    }
+                }
+            },
+            "blind_75": {
+                "name": "Blind 75",
+                "type": "problem_list",
+                "totalProblems": 75,
+                "description": "Classic curated list by Yangshun Tay, subset of NeetCode 150",
+                "categories": [
+                    "Arrays & Hashing",
+                    "Two Pointers",
+                    "Sliding Window",
+                    "Stack",
+                    "Binary Search",
+                    "Linked List",
+                    "Trees",
+                    "Tries",
+                    "Heap",
+                    "Backtracking",
+                    "Graphs",
+                    "Dynamic Programming",
+                    "Greedy",
+                    "Intervals"
+                ]
+            },
+            "striver_sde_sheet": {
+                "name": "Striver's SDE Sheet",
+                "type": "problem_list",
+                "source": "takeuforward.org",
+                "totalProblems": 191,
+                "difficulty": {
+                    "easy": 27,
+                    "medium": 84,
+                    "hard": 80
+                },
+                "categories": {
+                    "arrays_1": {
+                        "name": "Arrays Part-I",
+                        "count": 6
+                    },
+                    "arrays_2": {
+                        "name": "Arrays Part-II",
+                        "count": 6
+                    },
+                    "arrays_3": {
+                        "name": "Arrays Part-III",
+                        "count": 6
+                    },
+                    "arrays_4": {
+                        "name": "Arrays Part-IV",
+                        "count": 6
+                    },
+                    "linked_list_1": {
+                        "name": "Linked List",
+                        "count": 6
+                    },
+                    "linked_list_2": {
+                        "name": "Linked List Part-II",
+                        "count": 6
+                    },
+                    "linked_list_arrays": {
+                        "name": "Linked List and Arrays",
+                        "count": 6
+                    },
+                    "greedy": {
+                        "name": "Greedy Algorithm",
+                        "count": 6
+                    },
+                    "recursion": {
+                        "name": "Recursion",
+                        "count": 6
+                    },
+                    "recursion_backtracking": {
+                        "name": "Recursion and Backtracking",
+                        "count": 6
+                    },
+                    "binary_search": {
+                        "name": "Binary Search",
+                        "count": 8
+                    },
+                    "heaps": {
+                        "name": "Heaps",
+                        "count": 6
+                    },
+                    "stack_queue_1": {
+                        "name": "Stack and Queue",
+                        "count": 7
+                    },
+                    "stack_queue_2": {
+                        "name": "Stack and Queue Part-II",
+                        "count": 10
+                    },
+                    "strings_1": {
+                        "name": "String",
+                        "count": 6
+                    },
+                    "strings_2": {
+                        "name": "String Part-II",
+                        "count": 6
+                    },
+                    "binary_tree_1": {
+                        "name": "Binary Tree",
+                        "count": 12
+                    },
+                    "binary_tree_2": {
+                        "name": "Binary Tree Part-II",
+                        "count": 8
+                    },
+                    "binary_tree_3": {
+                        "name": "Binary Tree Part-III",
+                        "count": 7
+                    },
+                    "bst_1": {
+                        "name": "Binary Search Tree",
+                        "count": 7
+                    },
+                    "bst_2": {
+                        "name": "Binary Search Tree Part-II",
+                        "count": 8
+                    },
+                    "binary_tree_misc": {
+                        "name": "Binary Trees Miscellaneous",
+                        "count": 6
+                    },
+                    "graphs_1": {
+                        "name": "Graph",
+                        "count": 12
+                    },
+                    "graphs_2": {
+                        "name": "Graph Part-II",
+                        "count": 6
+                    },
+                    "dp_1": {
+                        "name": "Dynamic Programming",
+                        "count": 7
+                    },
+                    "dp_2": {
+                        "name": "Dynamic Programming Part-II",
+                        "count": 9
+                    },
+                    "trie": {
+                        "name": "Trie",
+                        "count": 7
+                    }
+                }
+            }
+        },
+        "dsa_books": {
+            "clrs": {
+                "name": "Introduction to Algorithms (CLRS)",
+                "edition": "4th Edition (2022)",
+                "authors": [
+                    "Thomas H. Cormen",
+                    "Charles E. Leiserson",
+                    "Ronald L. Rivest",
+                    "Clifford Stein"
+                ],
+                "parts": {
+                    "part_1": {
+                        "name": "Foundations",
+                        "chapters": [
+                            {
+                                "num": 1,
+                                "title": "The Role of Algorithms in Computing"
+                            },
+                            {
+                                "num": 2,
+                                "title": "Getting Started"
+                            },
+                            {
+                                "num": 3,
+                                "title": "Characterizing Running Times"
+                            },
+                            {
+                                "num": 4,
+                                "title": "Divide-and-Conquer"
+                            },
+                            {
+                                "num": 5,
+                                "title": "Probabilistic Analysis and Randomized Algorithms"
+                            }
+                        ]
+                    },
+                    "part_2": {
+                        "name": "Sorting and Order Statistics",
+                        "chapters": [
+                            {
+                                "num": 6,
+                                "title": "Heapsort"
+                            },
+                            {
+                                "num": 7,
+                                "title": "Quicksort"
+                            },
+                            {
+                                "num": 8,
+                                "title": "Sorting in Linear Time"
+                            },
+                            {
+                                "num": 9,
+                                "title": "Medians and Order Statistics"
+                            }
+                        ]
+                    },
+                    "part_3": {
+                        "name": "Data Structures",
+                        "chapters": [
+                            {
+                                "num": 10,
+                                "title": "Elementary Data Structures"
+                            },
+                            {
+                                "num": 11,
+                                "title": "Hash Tables"
+                            },
+                            {
+                                "num": 12,
+                                "title": "Binary Search Trees"
+                            },
+                            {
+                                "num": 13,
+                                "title": "Red-Black Trees"
+                            },
+                            {
+                                "num": 14,
+                                "title": "Augmenting Data Structures"
+                            }
+                        ]
+                    },
+                    "part_4": {
+                        "name": "Advanced Design and Analysis Techniques",
+                        "chapters": [
+                            {
+                                "num": 15,
+                                "title": "Dynamic Programming"
+                            },
+                            {
+                                "num": 16,
+                                "title": "Greedy Algorithms"
+                            },
+                            {
+                                "num": 17,
+                                "title": "Amortized Analysis"
+                            }
+                        ]
+                    },
+                    "part_5": {
+                        "name": "Advanced Data Structures",
+                        "chapters": [
+                            {
+                                "num": 18,
+                                "title": "B-Trees"
+                            },
+                            {
+                                "num": 19,
+                                "title": "Fibonacci Heaps"
+                            },
+                            {
+                                "num": 20,
+                                "title": "van Emde Boas Trees"
+                            },
+                            {
+                                "num": 21,
+                                "title": "Data Structures for Disjoint Sets"
+                            }
+                        ]
+                    },
+                    "part_6": {
+                        "name": "Graph Algorithms",
+                        "chapters": [
+                            {
+                                "num": 22,
+                                "title": "Elementary Graph Algorithms"
+                            },
+                            {
+                                "num": 23,
+                                "title": "Minimum Spanning Trees"
+                            },
+                            {
+                                "num": 24,
+                                "title": "Single-Source Shortest Paths"
+                            },
+                            {
+                                "num": 25,
+                                "title": "All-Pairs Shortest Paths"
+                            },
+                            {
+                                "num": 26,
+                                "title": "Maximum Flow"
+                            },
+                            {
+                                "num": 27,
+                                "title": "Matchings in Bipartite Graphs"
+                            }
+                        ]
+                    },
+                    "part_7": {
+                        "name": "Selected Topics",
+                        "chapters": [
+                            {
+                                "num": 28,
+                                "title": "Multithreaded Algorithms"
+                            },
+                            {
+                                "num": 29,
+                                "title": "Matrix Operations"
+                            },
+                            {
+                                "num": 30,
+                                "title": "Linear Programming"
+                            },
+                            {
+                                "num": 31,
+                                "title": "Polynomials and the FFT"
+                            },
+                            {
+                                "num": 32,
+                                "title": "Number-Theoretic Algorithms"
+                            },
+                            {
+                                "num": 33,
+                                "title": "String Matching"
+                            },
+                            {
+                                "num": 34,
+                                "title": "Computational Geometry"
+                            },
+                            {
+                                "num": 35,
+                                "title": "NP-Completeness"
+                            },
+                            {
+                                "num": 36,
+                                "title": "Approximation Algorithms"
+                            },
+                            {
+                                "num": 37,
+                                "title": "Online Algorithms"
+                            },
+                            {
+                                "num": 38,
+                                "title": "Machine Learning"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "system_design": {
+            "alex_xu_vol1": {
+                "name": "System Design Interview Vol 1",
+                "author": "Alex Xu",
+                "source": "bytebytego.com",
+                "chapters": [
+                    {
+                        "num": 1,
+                        "title": "Scale From Zero To Millions Of Users",
+                        "type": "concept"
+                    },
+                    {
+                        "num": 2,
+                        "title": "Back-of-the-Envelope Estimation",
+                        "type": "concept"
+                    },
+                    {
+                        "num": 3,
+                        "title": "A Framework For System Design Interviews",
+                        "type": "concept"
+                    },
+                    {
+                        "num": 4,
+                        "title": "Design A Rate Limiter",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 5,
+                        "title": "Design Consistent Hashing",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 6,
+                        "title": "Design A Key-Value Store",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 7,
+                        "title": "Design A Unique ID Generator",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 8,
+                        "title": "Design A URL Shortener",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 9,
+                        "title": "Design A Web Crawler",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 10,
+                        "title": "Design A Notification System",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 11,
+                        "title": "Design A News Feed System",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 12,
+                        "title": "Design A Chat System",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 13,
+                        "title": "Design A Search Autocomplete System",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 14,
+                        "title": "Design YouTube",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 15,
+                        "title": "Design Google Drive",
+                        "type": "case_study"
+                    },
+                    {
+                        "num": 16,
+                        "title": "The Learning Continues",
+                        "type": "concept"
+                    }
+                ]
+            },
+            "alex_xu_vol2": {
+                "name": "System Design Interview Vol 2",
+                "author": "Alex Xu",
+                "chapters": [
+                    {
+                        "title": "Proximity Service",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Nearby Friends",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Google Maps",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Distributed Message Queue",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Metrics Monitoring",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Ad Click Event Aggregation",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Hotel Reservation",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Distributed Email Service",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "S3-like Object Storage",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Real-time Gaming Leaderboard",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Payment System",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Digital Wallet",
+                        "type": "case_study"
+                    },
+                    {
+                        "title": "Stock Exchange",
+                        "type": "case_study"
+                    }
+                ]
+            },
+            "ddia": {
+                "name": "Designing Data-Intensive Applications",
+                "author": "Martin Kleppmann",
+                "parts": {
+                    "part_1": {
+                        "name": "Foundations of Data Systems",
+                        "chapters": [
+                            {
+                                "num": 1,
+                                "title": "Reliable, Scalable, and Maintainable Applications",
+                                "topics": [
+                                    "Faults vs Failures",
+                                    "Scalability Metrics",
+                                    "Maintainability"
+                                ]
+                            },
+                            {
+                                "num": 2,
+                                "title": "Data Models and Query Languages",
+                                "topics": [
+                                    "Relational vs Document",
+                                    "SQL",
+                                    "MapReduce"
+                                ]
+                            },
+                            {
+                                "num": 3,
+                                "title": "Storage and Retrieval",
+                                "topics": [
+                                    "Log-structured Storage",
+                                    "B-trees",
+                                    "LSM-trees",
+                                    "OLTP vs OLAP"
+                                ]
+                            },
+                            {
+                                "num": 4,
+                                "title": "Encoding and Evolution",
+                                "topics": [
+                                    "JSON",
+                                    "Thrift",
+                                    "Protobuf",
+                                    "Avro",
+                                    "Schema Evolution"
+                                ]
+                            }
+                        ]
+                    },
+                    "part_2": {
+                        "name": "Distributed Data",
+                        "chapters": [
+                            {
+                                "num": 5,
+                                "title": "Replication",
+                                "topics": [
+                                    "Leader-Follower",
+                                    "Multi-Leader",
+                                    "Leaderless"
+                                ]
+                            },
+                            {
+                                "num": 6,
+                                "title": "Partitioning",
+                                "topics": [
+                                    "Key Range",
+                                    "Hash Partitioning",
+                                    "Rebalancing"
+                                ]
+                            },
+                            {
+                                "num": 7,
+                                "title": "Transactions",
+                                "topics": [
+                                    "ACID",
+                                    "Isolation Levels",
+                                    "Serializability"
+                                ]
+                            },
+                            {
+                                "num": 8,
+                                "title": "The Trouble with Distributed Systems",
+                                "topics": [
+                                    "Network Faults",
+                                    "Partial Failures",
+                                    "Unreliable Clocks"
+                                ]
+                            },
+                            {
+                                "num": 9,
+                                "title": "Consistency and Consensus",
+                                "topics": [
+                                    "Linearizability",
+                                    "Ordering Guarantees",
+                                    "Distributed Transactions"
+                                ]
+                            }
+                        ]
+                    },
+                    "part_3": {
+                        "name": "Derived Data",
+                        "chapters": [
+                            {
+                                "num": 10,
+                                "title": "Batch Processing",
+                                "topics": [
+                                    "Unix Philosophy",
+                                    "MapReduce",
+                                    "Spark"
+                                ]
+                            },
+                            {
+                                "num": 11,
+                                "title": "Stream Processing",
+                                "topics": [
+                                    "Message Brokers",
+                                    "Stream Joins",
+                                    "Fault Tolerance"
+                                ]
+                            },
+                            {
+                                "num": 12,
+                                "title": "The Future of Data Systems",
+                                "topics": [
+                                    "Data Integration",
+                                    "Unbundling Databases"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "lld_design_patterns": {
+            "gof_patterns": {
+                "name": "Gang of Four Design Patterns",
+                "book": "Design Patterns: Elements of Reusable Object-Oriented Software",
+                "totalPatterns": 23,
+                "categories": {
+                    "creational": {
+                        "name": "Creational Patterns",
+                        "description": "Object creation mechanisms",
+                        "patterns": [
+                            {
+                                "name": "Abstract Factory",
+                                "description": "Creates families of related objects"
+                            },
+                            {
+                                "name": "Builder",
+                                "description": "Constructs complex objects step by step"
+                            },
+                            {
+                                "name": "Factory Method",
+                                "description": "Creates objects without specifying exact class"
+                            },
+                            {
+                                "name": "Prototype",
+                                "description": "Creates objects by cloning existing ones"
+                            },
+                            {
+                                "name": "Singleton",
+                                "description": "Ensures only one instance exists"
+                            }
+                        ]
+                    },
+                    "structural": {
+                        "name": "Structural Patterns",
+                        "description": "Class and object composition",
+                        "patterns": [
+                            {
+                                "name": "Adapter",
+                                "description": "Converts interface to another interface"
+                            },
+                            {
+                                "name": "Bridge",
+                                "description": "Decouples abstraction from implementation"
+                            },
+                            {
+                                "name": "Composite",
+                                "description": "Treats objects and compositions uniformly"
+                            },
+                            {
+                                "name": "Decorator",
+                                "description": "Adds responsibilities dynamically"
+                            },
+                            {
+                                "name": "Facade",
+                                "description": "Provides simplified interface to subsystem"
+                            },
+                            {
+                                "name": "Flyweight",
+                                "description": "Shares objects to reduce memory"
+                            },
+                            {
+                                "name": "Proxy",
+                                "description": "Controls access to an object"
+                            }
+                        ]
+                    },
+                    "behavioral": {
+                        "name": "Behavioral Patterns",
+                        "description": "Object communication and responsibility",
+                        "patterns": [
+                            {
+                                "name": "Chain of Responsibility",
+                                "description": "Passes request along handler chain"
+                            },
+                            {
+                                "name": "Command",
+                                "description": "Encapsulates request as object"
+                            },
+                            {
+                                "name": "Interpreter",
+                                "description": "Defines grammar representation"
+                            },
+                            {
+                                "name": "Iterator",
+                                "description": "Accesses elements sequentially"
+                            },
+                            {
+                                "name": "Mediator",
+                                "description": "Centralizes complex communications"
+                            },
+                            {
+                                "name": "Memento",
+                                "description": "Captures and restores object state"
+                            },
+                            {
+                                "name": "Observer",
+                                "description": "Notifies dependents of state changes"
+                            },
+                            {
+                                "name": "State",
+                                "description": "Alters behavior when state changes"
+                            },
+                            {
+                                "name": "Strategy",
+                                "description": "Defines interchangeable algorithms"
+                            },
+                            {
+                                "name": "Template Method",
+                                "description": "Defines skeleton with customizable steps"
+                            },
+                            {
+                                "name": "Visitor",
+                                "description": "Separates algorithm from object structure"
+                            }
+                        ]
+                    }
+                }
+            },
+            "lld_problems": {
+                "name": "Common LLD Interview Problems",
+                "problems": [
+                    {
+                        "name": "Parking Lot System",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "Classes",
+                            "Inheritance",
+                            "Strategy Pattern"
+                        ]
+                    },
+                    {
+                        "name": "Elevator System",
+                        "difficulty": "Hard",
+                        "concepts": [
+                            "State Pattern",
+                            "Scheduling",
+                            "Concurrency"
+                        ]
+                    },
+                    {
+                        "name": "Movie Ticket Booking (BookMyShow)",
+                        "difficulty": "Hard",
+                        "concepts": [
+                            "Concurrency",
+                            "Locking",
+                            "Observer Pattern"
+                        ]
+                    },
+                    {
+                        "name": "LRU Cache",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "HashMap",
+                            "Doubly Linked List"
+                        ]
+                    },
+                    {
+                        "name": "Vending Machine",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "State Pattern",
+                            "Strategy Pattern"
+                        ]
+                    },
+                    {
+                        "name": "ATM System",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "State Machine",
+                            "Chain of Responsibility"
+                        ]
+                    },
+                    {
+                        "name": "Library Management System",
+                        "difficulty": "Easy",
+                        "concepts": [
+                            "Basic OOP",
+                            "CRUD Operations"
+                        ]
+                    },
+                    {
+                        "name": "Chess Game",
+                        "difficulty": "Hard",
+                        "concepts": [
+                            "Strategy Pattern",
+                            "Polymorphism",
+                            "Inheritance"
+                        ]
+                    },
+                    {
+                        "name": "Snake and Ladder Game",
+                        "difficulty": "Easy",
+                        "concepts": [
+                            "Random",
+                            "Game Loop",
+                            "State"
+                        ]
+                    },
+                    {
+                        "name": "Tic-Tac-Toe",
+                        "difficulty": "Easy",
+                        "concepts": [
+                            "2D Array",
+                            "Win Condition Check"
+                        ]
+                    },
+                    {
+                        "name": "URL Shortener",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "Hashing",
+                            "Base62 Encoding"
+                        ]
+                    },
+                    {
+                        "name": "Chat Application",
+                        "difficulty": "Hard",
+                        "concepts": [
+                            "Observer Pattern",
+                            "Message Queue"
+                        ]
+                    },
+                    {
+                        "name": "Splitwise (Expense Sharing)",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "Graph",
+                            "Debt Simplification"
+                        ]
+                    },
+                    {
+                        "name": "Logger/Logging Framework",
+                        "difficulty": "Easy",
+                        "concepts": [
+                            "Singleton",
+                            "Chain of Responsibility"
+                        ]
+                    },
+                    {
+                        "name": "Traffic Signal Control",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "State Machine",
+                            "Timer"
+                        ]
+                    },
+                    {
+                        "name": "Hotel Management System",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "Booking",
+                            "Availability"
+                        ]
+                    },
+                    {
+                        "name": "Meeting Room Scheduler",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "Intervals",
+                            "Calendar"
+                        ]
+                    },
+                    {
+                        "name": "File Storage System",
+                        "difficulty": "Hard",
+                        "concepts": [
+                            "Composite Pattern",
+                            "Tree Structure"
+                        ]
+                    },
+                    {
+                        "name": "Online Bookstore",
+                        "difficulty": "Medium",
+                        "concepts": [
+                            "Cart",
+                            "Inventory",
+                            "Orders"
+                        ]
+                    },
+                    {
+                        "name": "Shopping Cart",
+                        "difficulty": "Easy",
+                        "concepts": [
+                            "Add/Remove Items",
+                            "Price Calculation"
+                        ]
+                    }
+                ]
+            }
+        },
+        "behavioral": {
+            "amazon_lps": {
+                "name": "Amazon Leadership Principles",
+                "totalPrinciples": 16,
+                "principles": [
+                    {
+                        "name": "Customer Obsession",
+                        "description": "Start with the customer and work backward"
+                    },
+                    {
+                        "name": "Ownership",
+                        "description": "Think long-term, act on behalf of entire company"
+                    },
+                    {
+                        "name": "Invent and Simplify",
+                        "description": "Expect innovation and find ways to simplify"
+                    },
+                    {
+                        "name": "Are Right, A Lot",
+                        "description": "Have strong judgment and good instincts"
+                    },
+                    {
+                        "name": "Learn and Be Curious",
+                        "description": "Never stop learning, explore new possibilities"
+                    },
+                    {
+                        "name": "Hire and Develop the Best",
+                        "description": "Raise the bar with every hire"
+                    },
+                    {
+                        "name": "Insist on the Highest Standards",
+                        "description": "Relentlessly high standards"
+                    },
+                    {
+                        "name": "Think Big",
+                        "description": "Create bold direction that inspires"
+                    },
+                    {
+                        "name": "Bias for Action",
+                        "description": "Speed matters, value calculated risk-taking"
+                    },
+                    {
+                        "name": "Frugality",
+                        "description": "Accomplish more with less"
+                    },
+                    {
+                        "name": "Earn Trust",
+                        "description": "Listen attentively, speak candidly"
+                    },
+                    {
+                        "name": "Dive Deep",
+                        "description": "Operate at all levels, stay connected to details"
+                    },
+                    {
+                        "name": "Have Backbone; Disagree and Commit",
+                        "description": "Respectfully challenge, then commit wholly"
+                    },
+                    {
+                        "name": "Deliver Results",
+                        "description": "Focus on key inputs, deliver with quality"
+                    },
+                    {
+                        "name": "Strive to be Earth's Best Employer",
+                        "description": "Create safer, more diverse workplace"
+                    },
+                    {
+                        "name": "Success and Scale Bring Broad Responsibility",
+                        "description": "Be humble about broader effects"
+                    }
+                ]
+            },
+            "star_method": {
+                "name": "STAR Method",
+                "components": [
+                    {
+                        "letter": "S",
+                        "name": "Situation",
+                        "description": "Set the context briefly"
+                    },
+                    {
+                        "letter": "T",
+                        "name": "Task",
+                        "description": "Describe your responsibility"
+                    },
+                    {
+                        "letter": "A",
+                        "name": "Action",
+                        "description": "Explain what YOU did (use 'I' statements)"
+                    },
+                    {
+                        "letter": "R",
+                        "name": "Result",
+                        "description": "Share quantifiable outcomes"
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,788 @@
+{
+    "meta": {
+        "version": "1.2",
+        "description": "Topic-to-Task mapping by level (SDE-1/2) with learning resources",
+        "resourceChannels": {
+            "neetcode": {
+                "name": "NeetCode",
+                "url": "https://www.youtube.com/@NeetCode",
+                "language": "Python",
+                "style": "Clear, concise, pattern-focused"
+            },
+            "striver": {
+                "name": "Striver (Take U Forward)",
+                "url": "https://www.youtube.com/@takeUforward",
+                "language": "C++/Java",
+                "style": "In-depth, thought process focus"
+            },
+            "leetcode": {
+                "name": "LeetCode",
+                "url": "https://leetcode.com",
+                "type": "Practice Platform"
+            }
+        }
+    },
+    "topicMappings": {
+        "sde1": {
+            "1.1.2": {
+                "syllabusId": "1.1.2",
+                "syllabusTitle": "Two Pointer Technique",
+                "category": "Arrays & Strings",
+                "tasks": [
+                    {
+                        "id": "task-two-sum",
+                        "name": "Two Sum",
+                        "leetcodeNum": 1,
+                        "difficulty": "Easy",
+                        "pattern": "Same Direction",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/two-sum/",
+                            "neetcode": "https://www.youtube.com/watch?v=KLlXCFG5TnA",
+                            "neetcodeio": "https://neetcode.io/problems/two-integer-sum"
+                        }
+                    },
+                    {
+                        "id": "task-valid-palindrome",
+                        "name": "Valid Palindrome",
+                        "leetcodeNum": 125,
+                        "difficulty": "Easy",
+                        "pattern": "Opposite Direction (Convergent)",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/valid-palindrome/",
+                            "neetcode": "https://www.youtube.com/watch?v=jJXJ16kPFWg"
+                        }
+                    },
+                    {
+                        "id": "task-two-sum-ii",
+                        "name": "Two Sum II",
+                        "leetcodeNum": 167,
+                        "difficulty": "Medium",
+                        "pattern": "Opposite Direction",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+                            "neetcode": "https://www.youtube.com/watch?v=cQ1Oz4ckceM"
+                        }
+                    },
+                    {
+                        "id": "task-3sum",
+                        "name": "3Sum",
+                        "leetcodeNum": 15,
+                        "difficulty": "Medium",
+                        "pattern": "Opposite Direction",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/3sum/",
+                            "neetcode": "https://www.youtube.com/watch?v=jzZsG8n2R9A"
+                        }
+                    },
+                    {
+                        "id": "task-container-water",
+                        "name": "Container With Most Water",
+                        "leetcodeNum": 11,
+                        "difficulty": "Medium",
+                        "pattern": "Opposite Direction",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/container-with-most-water/",
+                            "neetcode": "https://www.youtube.com/watch?v=UuiTKBwPgAo"
+                        }
+                    },
+                    {
+                        "id": "task-trapping-rain",
+                        "name": "Trapping Rain Water",
+                        "leetcodeNum": 42,
+                        "difficulty": "Hard",
+                        "pattern": "Opposite Direction",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/trapping-rain-water/",
+                            "neetcode": "https://www.youtube.com/watch?v=ZI2z5pq0TqA"
+                        }
+                    }
+                ]
+            },
+            "1.1.3": {
+                "syllabusId": "1.1.3",
+                "syllabusTitle": "Sliding Window",
+                "category": "Arrays & Strings",
+                "tasks": [
+                    {
+                        "id": "task-buy-sell-stock",
+                        "name": "Best Time to Buy and Sell Stock",
+                        "leetcodeNum": 121,
+                        "difficulty": "Easy",
+                        "pattern": "Fixed Size Window",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+                            "neetcode": "https://www.youtube.com/watch?v=1pkOgXD63yU"
+                        }
+                    },
+                    {
+                        "id": "task-longest-substring",
+                        "name": "Longest Substring Without Repeating Characters",
+                        "leetcodeNum": 3,
+                        "difficulty": "Medium",
+                        "pattern": "Variable Size Window",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+                            "neetcode": "https://www.youtube.com/watch?v=wiGpQwVHdE0"
+                        }
+                    },
+                    {
+                        "id": "task-longest-repeating-char",
+                        "name": "Longest Repeating Character Replacement",
+                        "leetcodeNum": 424,
+                        "difficulty": "Medium",
+                        "pattern": "Variable Size Window",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+                            "neetcode": "https://www.youtube.com/watch?v=gqXU1UyA8pk"
+                        }
+                    },
+                    {
+                        "id": "task-permutation-string",
+                        "name": "Permutation in String",
+                        "leetcodeNum": 567,
+                        "difficulty": "Medium",
+                        "pattern": "Fixed Size Window",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/permutation-in-string/",
+                            "neetcode": "https://www.youtube.com/watch?v=UbyhOgBN834"
+                        }
+                    }
+                ]
+            },
+            "1.1.4": {
+                "syllabusId": "1.1.4",
+                "syllabusTitle": "Prefix Sum",
+                "category": "Arrays & Strings",
+                "tasks": [
+                    {
+                        "id": "task-range-sum-query",
+                        "name": "Range Sum Query - Immutable",
+                        "leetcodeNum": 303,
+                        "difficulty": "Easy",
+                        "pattern": "1D Prefix Sum",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/range-sum-query-immutable/"
+                        }
+                    },
+                    {
+                        "id": "task-subarray-sum-k",
+                        "name": "Subarray Sum Equals K",
+                        "leetcodeNum": 560,
+                        "difficulty": "Medium",
+                        "pattern": "Prefix Sum with HashMap",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/subarray-sum-equals-k/",
+                            "neetcode": "https://www.youtube.com/watch?v=fFVZt-6sgyo"
+                        }
+                    }
+                ]
+            },
+            "1.1.5": {
+                "syllabusId": "1.1.5",
+                "syllabusTitle": "Kadane's Algorithm",
+                "category": "Arrays & Strings",
+                "tasks": [
+                    {
+                        "id": "task-max-subarray",
+                        "name": "Maximum Subarray",
+                        "leetcodeNum": 53,
+                        "difficulty": "Medium",
+                        "pattern": "Classic Kadane's",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/maximum-subarray/",
+                            "neetcode": "https://www.youtube.com/watch?v=5WZl3MMT0Eg"
+                        }
+                    },
+                    {
+                        "id": "task-max-product-subarray",
+                        "name": "Maximum Product Subarray",
+                        "leetcodeNum": 152,
+                        "difficulty": "Medium",
+                        "pattern": "Modified Kadane's",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/maximum-product-subarray/",
+                            "neetcode": "https://www.youtube.com/watch?v=lXVy6YWFcRM"
+                        }
+                    }
+                ]
+            },
+            "1.2.3": {
+                "syllabusId": "1.2.3",
+                "syllabusTitle": "Fast & Slow Pointer",
+                "category": "Linked Lists",
+                "tasks": [
+                    {
+                        "id": "task-linked-list-cycle",
+                        "name": "Linked List Cycle",
+                        "leetcodeNum": 141,
+                        "difficulty": "Easy",
+                        "pattern": "Cycle Detection",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/linked-list-cycle/",
+                            "neetcode": "https://www.youtube.com/watch?v=gBTe7lFR3vc"
+                        }
+                    },
+                    {
+                        "id": "task-middle-linked-list",
+                        "name": "Middle of the Linked List",
+                        "leetcodeNum": 876,
+                        "difficulty": "Easy",
+                        "pattern": "Finding Middle",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/middle-of-the-linked-list/"
+                        }
+                    },
+                    {
+                        "id": "task-find-duplicate",
+                        "name": "Find the Duplicate Number",
+                        "leetcodeNum": 287,
+                        "difficulty": "Medium",
+                        "pattern": "Floyd's Algorithm",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/find-the-duplicate-number/",
+                            "neetcode": "https://www.youtube.com/watch?v=wjYnzkAhcNk"
+                        }
+                    }
+                ]
+            },
+            "1.2.4": {
+                "syllabusId": "1.2.4",
+                "syllabusTitle": "Reversal Patterns",
+                "category": "Linked Lists",
+                "tasks": [
+                    {
+                        "id": "task-reverse-linked-list",
+                        "name": "Reverse Linked List",
+                        "leetcodeNum": 206,
+                        "difficulty": "Easy",
+                        "pattern": "Iterative Reversal",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/reverse-linked-list/",
+                            "neetcode": "https://www.youtube.com/watch?v=G0_I-ZF0S38"
+                        }
+                    },
+                    {
+                        "id": "task-reverse-nodes-k-group",
+                        "name": "Reverse Nodes in k-Group",
+                        "leetcodeNum": 25,
+                        "difficulty": "Hard",
+                        "pattern": "Reverse in Groups",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+                            "neetcode": "https://www.youtube.com/watch?v=1UOPsfP85V4"
+                        }
+                    }
+                ]
+            },
+            "1.3.2": {
+                "syllabusId": "1.3.2",
+                "syllabusTitle": "Stack Applications",
+                "category": "Stacks & Queues",
+                "tasks": [
+                    {
+                        "id": "task-valid-parentheses",
+                        "name": "Valid Parentheses",
+                        "leetcodeNum": 20,
+                        "difficulty": "Easy",
+                        "pattern": "Parentheses Balance",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/valid-parentheses/",
+                            "neetcode": "https://www.youtube.com/watch?v=WTzjTskDFMg"
+                        }
+                    },
+                    {
+                        "id": "task-min-stack",
+                        "name": "Min Stack",
+                        "leetcodeNum": 155,
+                        "difficulty": "Medium",
+                        "pattern": "Stack Design",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/min-stack/",
+                            "neetcode": "https://www.youtube.com/watch?v=qkLl7nAwDPo"
+                        }
+                    },
+                    {
+                        "id": "task-eval-rpn",
+                        "name": "Evaluate Reverse Polish Notation",
+                        "leetcodeNum": 150,
+                        "difficulty": "Medium",
+                        "pattern": "Expression Evaluation",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+                            "neetcode": "https://www.youtube.com/watch?v=iu0082c4HDE"
+                        }
+                    },
+                    {
+                        "id": "task-daily-temperatures",
+                        "name": "Daily Temperatures",
+                        "leetcodeNum": 739,
+                        "difficulty": "Medium",
+                        "pattern": "Monotonic Stack",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/daily-temperatures/",
+                            "neetcode": "https://www.youtube.com/watch?v=cTBiBSnjO3c"
+                        }
+                    },
+                    {
+                        "id": "task-largest-rectangle",
+                        "name": "Largest Rectangle in Histogram",
+                        "leetcodeNum": 84,
+                        "difficulty": "Hard",
+                        "pattern": "Monotonic Stack",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+                            "neetcode": "https://www.youtube.com/watch?v=zx5Sw9130L0"
+                        }
+                    }
+                ]
+            },
+            "1.5.3": {
+                "syllabusId": "1.5.3",
+                "syllabusTitle": "Tree Traversals (DFS)",
+                "category": "Trees",
+                "tasks": [
+                    {
+                        "id": "task-inorder-traversal",
+                        "name": "Binary Tree Inorder Traversal",
+                        "leetcodeNum": 94,
+                        "difficulty": "Easy",
+                        "pattern": "Inorder DFS",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
+                        }
+                    },
+                    {
+                        "id": "task-max-depth-tree",
+                        "name": "Maximum Depth of Binary Tree",
+                        "leetcodeNum": 104,
+                        "difficulty": "Easy",
+                        "pattern": "DFS Depth",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+                            "neetcode": "https://www.youtube.com/watch?v=hTM3phVI6YQ"
+                        }
+                    },
+                    {
+                        "id": "task-invert-tree",
+                        "name": "Invert Binary Tree",
+                        "leetcodeNum": 226,
+                        "difficulty": "Easy",
+                        "pattern": "DFS Modification",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/invert-binary-tree/",
+                            "neetcode": "https://www.youtube.com/watch?v=OnSn2XEQ4MY"
+                        }
+                    },
+                    {
+                        "id": "task-level-order-traversal",
+                        "name": "Binary Tree Level Order Traversal",
+                        "leetcodeNum": 102,
+                        "difficulty": "Medium",
+                        "pattern": "BFS Level Order",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+                            "neetcode": "https://www.youtube.com/watch?v=6ZnyEApgFYg"
+                        }
+                    }
+                ]
+            },
+            "1.5.7": {
+                "syllabusId": "1.5.7",
+                "syllabusTitle": "Binary Search Tree (BST)",
+                "category": "Trees",
+                "tasks": [
+                    {
+                        "id": "task-validate-bst",
+                        "name": "Validate Binary Search Tree",
+                        "leetcodeNum": 98,
+                        "difficulty": "Medium",
+                        "pattern": "BST Validation",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/validate-binary-search-tree/",
+                            "neetcode": "https://www.youtube.com/watch?v=s6ATEkipzow"
+                        }
+                    },
+                    {
+                        "id": "task-kth-smallest-bst",
+                        "name": "Kth Smallest Element in a BST",
+                        "leetcodeNum": 230,
+                        "difficulty": "Medium",
+                        "pattern": "Inorder Traversal",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+                            "neetcode": "https://www.youtube.com/watch?v=5LUXSvjmGCw"
+                        }
+                    }
+                ]
+            },
+            "1.7.5": {
+                "syllabusId": "1.7.5",
+                "syllabusTitle": "Topological Sort",
+                "category": "Graphs",
+                "tasks": [
+                    {
+                        "id": "task-course-schedule",
+                        "name": "Course Schedule",
+                        "leetcodeNum": 207,
+                        "difficulty": "Medium",
+                        "pattern": "DFS/Kahn's",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/course-schedule/",
+                            "neetcode": "https://www.youtube.com/watch?v=EgI5nU9etnU"
+                        }
+                    },
+                    {
+                        "id": "task-course-schedule-ii",
+                        "name": "Course Schedule II",
+                        "leetcodeNum": 210,
+                        "difficulty": "Medium",
+                        "pattern": "Kahn's Algorithm",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/course-schedule-ii/",
+                            "neetcode": "https://www.youtube.com/watch?v=Akt3glAwyfY"
+                        }
+                    }
+                ]
+            },
+            "1.7.9": {
+                "syllabusId": "1.7.9",
+                "syllabusTitle": "Union-Find",
+                "category": "Graphs",
+                "tasks": [
+                    {
+                        "id": "task-redundant-connection",
+                        "name": "Redundant Connection",
+                        "leetcodeNum": 684,
+                        "difficulty": "Medium",
+                        "pattern": "Cycle Detection",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/redundant-connection/",
+                            "neetcode": "https://www.youtube.com/watch?v=FXWRE67PLL0"
+                        }
+                    }
+                ]
+            },
+            "1.10.3": {
+                "syllabusId": "1.10.3",
+                "syllabusTitle": "Knapsack Patterns",
+                "category": "Dynamic Programming",
+                "tasks": [
+                    {
+                        "id": "task-partition-subset",
+                        "name": "Partition Equal Subset Sum",
+                        "leetcodeNum": 416,
+                        "difficulty": "Medium",
+                        "pattern": "0/1 Knapsack",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/partition-equal-subset-sum/",
+                            "neetcode": "https://www.youtube.com/watch?v=IsvocB5BJhw"
+                        }
+                    },
+                    {
+                        "id": "task-coin-change",
+                        "name": "Coin Change",
+                        "leetcodeNum": 322,
+                        "difficulty": "Medium",
+                        "pattern": "Unbounded Knapsack",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/coin-change/",
+                            "neetcode": "https://www.youtube.com/watch?v=H9bfqozjoqs"
+                        }
+                    }
+                ]
+            },
+            "1.10.5": {
+                "syllabusId": "1.10.5",
+                "syllabusTitle": "LIS Pattern",
+                "category": "Dynamic Programming",
+                "tasks": [
+                    {
+                        "id": "task-lis",
+                        "name": "Longest Increasing Subsequence",
+                        "leetcodeNum": 300,
+                        "difficulty": "Medium",
+                        "pattern": "LIS",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/longest-increasing-subsequence/",
+                            "neetcode": "https://www.youtube.com/watch?v=cjWnW0hdF1Y"
+                        }
+                    }
+                ]
+            },
+            "2.2": {
+                "syllabusId": "2.2",
+                "syllabusTitle": "Low-Level Design (LLD)",
+                "category": "System Design & OOP",
+                "tasks": [
+                    {
+                        "id": "task-lld-parking-lot",
+                        "name": "Design Parking Lot",
+                        "difficulty": "Medium",
+                        "pattern": "OOP Design",
+                        "resources": {
+                            "guide": "https://www.youtube.com/watch?v=tVRyb4HaHgw",
+                            "refactoring_guru": "https://refactoring.guru/design-patterns"
+                        }
+                    },
+                    {
+                        "id": "task-lld-elevator",
+                        "name": "Design Elevator System",
+                        "difficulty": "Hard",
+                        "pattern": "State Pattern",
+                        "resources": {
+                            "guide": "https://www.youtube.com/watch?v=siqiJAJWUVg"
+                        }
+                    },
+                    {
+                        "id": "task-lru-cache",
+                        "name": "LRU Cache",
+                        "leetcodeNum": 146,
+                        "difficulty": "Medium",
+                        "pattern": "HashMap + Linked List",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/lru-cache/",
+                            "neetcode": "https://www.youtube.com/watch?v=7ABFKPK2hD4"
+                        }
+                    }
+                ]
+            }
+        },
+        "sde2": {
+            "1.1.1": {
+                "syllabusId": "1.1.1",
+                "syllabusTitle": "Trie (Prefix Tree)",
+                "category": "Advanced Data Structures",
+                "tasks": [
+                    {
+                        "id": "task-implement-trie",
+                        "name": "Implement Trie",
+                        "leetcodeNum": 208,
+                        "difficulty": "Medium",
+                        "pattern": "Trie Basics",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+                            "neetcode": "https://www.youtube.com/watch?v=oobqoCJlHA0"
+                        }
+                    },
+                    {
+                        "id": "task-word-search-ii",
+                        "name": "Word Search II",
+                        "leetcodeNum": 212,
+                        "difficulty": "Hard",
+                        "pattern": "Trie + DFS",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/word-search-ii/",
+                            "neetcode": "https://www.youtube.com/watch?v=asbcE9mZz_U"
+                        }
+                    }
+                ]
+            },
+            "1.1.2": {
+                "syllabusId": "1.1.2",
+                "syllabusTitle": "Segment Tree",
+                "category": "Advanced Data Structures",
+                "tasks": [
+                    {
+                        "id": "task-range-sum-mutable",
+                        "name": "Range Sum Query - Mutable",
+                        "leetcodeNum": 307,
+                        "difficulty": "Medium",
+                        "pattern": "Segment Tree",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/range-sum-query-mutable/",
+                            "neetcode": "https://www.youtube.com/watch?v=None"
+                        }
+                    }
+                ]
+            },
+            "1.2.1": {
+                "syllabusId": "1.2.1",
+                "syllabusTitle": "Shortest Path Algorithms",
+                "category": "Advanced Graph Algorithms",
+                "tasks": [
+                    {
+                        "id": "task-network-delay",
+                        "name": "Network Delay Time",
+                        "leetcodeNum": 743,
+                        "difficulty": "Medium",
+                        "pattern": "Dijkstra",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/network-delay-time/",
+                            "neetcode": "https://www.youtube.com/watch?v=EaphyqKU4PQ"
+                        }
+                    },
+                    {
+                        "id": "task-cheapest-flights",
+                        "name": "Cheapest Flights Within K Stops",
+                        "leetcodeNum": 787,
+                        "difficulty": "Medium",
+                        "pattern": "Bellman-Ford / Dijkstra",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+                        }
+                    }
+                ]
+            },
+            "1.2.2": {
+                "syllabusId": "1.2.2",
+                "syllabusTitle": "Minimum Spanning Tree",
+                "category": "Advanced Graph Algorithms",
+                "tasks": [
+                    {
+                        "id": "task-min-cost-connect-points",
+                        "name": "Min Cost to Connect All Points",
+                        "leetcodeNum": 1584,
+                        "difficulty": "Medium",
+                        "pattern": "Prim's / Kruskal's",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+                            "neetcode": "https://www.youtube.com/watch?v=f7JOBJIC-NA"
+                        }
+                    }
+                ]
+            },
+            "1.2.3": {
+                "syllabusId": "1.2.3",
+                "syllabusTitle": "Advanced Graph Problems",
+                "category": "Advanced Graph Algorithms",
+                "tasks": [
+                    {
+                        "id": "task-critical-connections",
+                        "name": "Critical Connections in a Network",
+                        "leetcodeNum": 1192,
+                        "difficulty": "Hard",
+                        "pattern": "Tarjan's Bridge Finding",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/critical-connections-in-a-network/",
+                            "neetcode": "https://www.youtube.com/watch?v=RYaakWv5m6o"
+                        }
+                    },
+                    {
+                        "id": "task-connected-components",
+                        "name": "Number of Connected Components",
+                        "leetcodeNum": 323,
+                        "difficulty": "Medium",
+                        "pattern": "Union-Find / DFS",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+                            "neetcode": "https://www.youtube.com/watch?v=8f1XPm4WOUc"
+                        }
+                    }
+                ]
+            },
+            "2.1": {
+                "syllabusId": "2.1",
+                "syllabusTitle": "System Design Fundamentals",
+                "category": "System Design",
+                "tasks": [
+                    {
+                        "id": "task-sys-design-primer",
+                        "name": "Study System Design Primer",
+                        "difficulty": "Medium",
+                        "pattern": "Fundamentals",
+                        "resources": {
+                            "guide": "https://github.com/donnemartin/system-design-primer"
+                        }
+                    },
+                    {
+                        "id": "task-ddia-ch1",
+                        "name": "Read DDIA Chapter 1",
+                        "difficulty": "Hard",
+                        "pattern": "Core Concepts",
+                        "resources": {
+                            "guide": "https://dataintensive.net/"
+                        }
+                    }
+                ]
+            },
+            "3.3": {
+                "syllabusId": "3.3",
+                "syllabusTitle": "Common LLD Problems",
+                "category": "Low-Level Design",
+                "tasks": [
+                    {
+                        "id": "task-sde2-parking-lot",
+                        "name": "Design Parking Lot",
+                        "difficulty": "Medium",
+                        "pattern": "OOP Design",
+                        "resources": {
+                            "guide": "https://www.youtube.com/watch?v=tVRyb4HaHgw"
+                        }
+                    },
+                    {
+                        "id": "task-sde2-elevator",
+                        "name": "Design Elevator System",
+                        "difficulty": "Hard",
+                        "pattern": "State Pattern",
+                        "resources": {
+                            "guide": "https://www.youtube.com/watch?v=siqiJAJWUVg"
+                        }
+                    },
+                    {
+                        "id": "task-movie-booking",
+                        "name": "Movie Ticket Booking System",
+                        "difficulty": "Medium",
+                        "pattern": "System Design",
+                        "resources": {
+                            "guide": "https://medium.com/geekculture/system-design-movie-ticket-booking-system-3fb86e426f0"
+                        }
+                    }
+                ]
+            },
+            "4.2.1": {
+                "syllabusId": "4.2.1",
+                "syllabusTitle": "Producer-Consumer Problem",
+                "category": "Concurrency",
+                "tasks": [
+                    {
+                        "id": "task-print-in-order",
+                        "name": "Print in Order",
+                        "leetcodeNum": 1114,
+                        "difficulty": "Easy",
+                        "pattern": "Synchronization",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/print-in-order/"
+                        }
+                    },
+                    {
+                        "id": "task-print-foobar",
+                        "name": "Print FooBar Alternately",
+                        "leetcodeNum": 1115,
+                        "difficulty": "Medium",
+                        "pattern": "Synchronization",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/print-foobar-alternately/"
+                        }
+                    },
+                    {
+                        "id": "task-bounded-queue",
+                        "name": "Design Bounded Blocking Queue",
+                        "leetcodeNum": 1188,
+                        "difficulty": "Medium",
+                        "pattern": "Producer-Consumer",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/design-bounded-blocking-queue/"
+                        }
+                    }
+                ]
+            },
+            "4.2.3": {
+                "syllabusId": "4.2.3",
+                "syllabusTitle": "Readers-Writers Problem",
+                "category": "Concurrency",
+                "tasks": [
+                    {
+                        "id": "task-fizz-buzz-multi",
+                        "name": "Fizz Buzz Multithreaded",
+                        "leetcodeNum": 1195,
+                        "difficulty": "Medium",
+                        "pattern": "Synchronization",
+                        "resources": {
+                            "leetcode": "https://leetcode.com/problems/fizz-buzz-multithreaded/"
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

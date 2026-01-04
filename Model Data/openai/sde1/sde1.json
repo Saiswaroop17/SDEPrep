@@ -1,0 +1,282 @@
+{
+    "exam_body": "FAANG Engineering Recruitment",
+    "level": "Level-1 (SDE-1 / New Grad / Entry Level)",
+    "evaluation_goal": "Translate problem statements into correct, efficient, readable code; reason about complexity; apply standard problem-solving patterns reliably.",
+    "syllabus_modules": [
+        {
+            "module_id": "MOD_01",
+            "module_name": "Programming Foundations",
+            "topics": [
+                {
+                    "topic": "Execution Model",
+                    "details": [
+                        "Compilation vs Interpretation",
+                        "Runtime Environment",
+                        "Call Stack Mechanics",
+                        "Heap Allocation",
+                        "Stack/Heap Overflow",
+                        "Function Call Overhead",
+                        "Tail Recursion"
+                    ]
+                },
+                {
+                    "topic": "Variables & Memory",
+                    "details": [
+                        "Primitive vs Reference Types",
+                        "Memory Layout",
+                        "Shallow vs Deep Copy",
+                        "Pass-by-value vs Reference Semantics",
+                        "Mutability/Immutability",
+                        "Variable Lifetime",
+                        "Scope"
+                    ]
+                },
+                {
+                    "topic": "Control Flow",
+                    "details": [
+                        "Conditional Branching",
+                        "Nested Conditions",
+                        "Early Returns",
+                        "Loop Constructs",
+                        "Loop Invariants",
+                        "Break vs Continue"
+                    ]
+                },
+                {
+                    "topic": "Standard Library Proficiency",
+                    "details": [
+                        "Arrays/Lists",
+                        "Hash Maps/Dictionaries",
+                        "Sets",
+                        "Built-in Sorting",
+                        "String Utilities",
+                        "Math Utilities"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "MOD_02",
+            "module_name": "Array & String Fundamentals",
+            "topics": [
+                {
+                    "topic": "Arrays Core",
+                    "details": [
+                        "Static vs Dynamic Arrays",
+                        "Index-based Access Cost",
+                        "Insert/Delete Cost",
+                        "Cache Locality",
+                        "In-place vs Auxiliary Space"
+                    ]
+                },
+                {
+                    "topic": "Array Patterns",
+                    "details": [
+                        "Traversal & Scanning",
+                        "Prefix Sums",
+                        "Difference Arrays",
+                        "Two-pointer Technique",
+                        "Sliding Window (Fixed/Variable)",
+                        "Kadane’s Algorithm",
+                        "Frequency Counting",
+                        "Index Marking Tricks",
+                        "Cyclic Sort",
+                        "Partitioning Logic",
+                        "Merge Logic"
+                    ]
+                },
+                {
+                    "topic": "Strings Core",
+                    "details": [
+                        "Character Encoding (ASCII/UTF-8)",
+                        "Immutability Implications",
+                        "Substring Cost Models"
+                    ]
+                },
+                {
+                    "topic": "String Patterns",
+                    "details": [
+                        "Two-pointer on Strings",
+                        "Sliding Window on Strings",
+                        "Frequency Maps (Anagrams)",
+                        "Palindrome-based Problems",
+                        "Subsequence vs Substring",
+                        "Basic Pattern Matching",
+                        "Buffering Strategies"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "MOD_03",
+            "module_name": "Linked Lists",
+            "topics": [
+                {
+                    "topic": "Structural Concepts",
+                    "details": [
+                        "Node Structure",
+                        "Pointer Manipulation",
+                        "Singly vs Doubly Linked",
+                        "Dummy Node Usage",
+                        "Head/Tail Management"
+                    ]
+                },
+                {
+                    "topic": "Problem Patterns",
+                    "details": [
+                        "Fast & Slow Pointers",
+                        "Cycle Detection",
+                        "List Reversal Patterns",
+                        "Partial Reversal",
+                        "Merging Lists",
+                        "Intersection Detection",
+                        "Deletion without Head",
+                        "Reordering Patterns"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "MOD_04",
+            "module_name": "Stacks & Queues",
+            "topics": [
+                {
+                    "topic": "Stack Framework",
+                    "details": [
+                        "LIFO Behavior",
+                        "Implementation (Array vs List)",
+                        "Expression Evaluation",
+                        "Parenthesis Matching",
+                        "Monotonic Stack Patterns",
+                        "Next Greater/Smaller Element",
+                        "Undo/Redo Modeling"
+                    ]
+                },
+                {
+                    "topic": "Queue Framework",
+                    "details": [
+                        "FIFO Behavior",
+                        "Circular Queue Logic",
+                        "Deque Usage",
+                        "Sliding Window with Deque",
+                        "BFS-style Intro",
+                        "Task Scheduling Simulation",
+                        "Rate-limiting Basics"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "MOD_05",
+            "module_name": "Recursion & Backtracking",
+            "topics": [
+                {
+                    "topic": "Recursion Foundations",
+                    "details": [
+                        "Base Case Formulation",
+                        "Recursive State Definition",
+                        "Stack Frame Behavior",
+                        "Recursion vs Iteration Tradeoffs"
+                    ]
+                },
+                {
+                    "topic": "Backtracking Patterns",
+                    "details": [
+                        "Subsets Generation",
+                        "Permutations",
+                        "Combinations",
+                        "Decision Tree Exploration",
+                        "Constraint Satisfaction",
+                        "Pruning Strategies",
+                        "Choice-Explore-Unchoose Pattern"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "MOD_06",
+            "module_name": "Searching & Sorting",
+            "topics": [
+                {
+                    "topic": "Searching Patterns",
+                    "details": [
+                        "Linear Search",
+                        "Binary Search (Standard)",
+                        "Binary Search on Rotated Arrays",
+                        "Binary Search on Answer Space",
+                        "Lower/Upper Bound Logic"
+                    ]
+                },
+                {
+                    "topic": "Sorting Mastery",
+                    "details": [
+                        "Comparison vs Non-comparison",
+                        "Stability",
+                        "In-place vs Extra Space",
+                        "Merge Sort",
+                        "Quick Sort",
+                        "Heap Sort (Conceptual)"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "MOD_07",
+            "module_name": "Hashing & Maps",
+            "topics": [
+                {
+                    "topic": "Hashing Foundations",
+                    "details": [
+                        "Hash Functions",
+                        "Collision Handling (Chaining vs Open Addressing)",
+                        "Load Factor",
+                        "Amortized Complexity"
+                    ]
+                },
+                {
+                    "topic": "Hash Problem Categories",
+                    "details": [
+                        "Frequency Counting",
+                        "Lookup Optimization",
+                        "Pair-sum / K-sum",
+                        "Deduplication",
+                        "Grouping Problems",
+                        "Index Caching",
+                        "Sliding Window with Hashing"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "MOD_08",
+            "module_name": "Time & Space Complexity",
+            "topics": [
+                {
+                    "topic": "Time Complexity",
+                    "details": [
+                        "Big-O, Big-Theta, Big-Omega",
+                        "Worst/Average/Best Case",
+                        "Nested Loops",
+                        "Recursion Complexity",
+                        "Logarithmic Behavior"
+                    ]
+                },
+                {
+                    "topic": "Space Complexity",
+                    "details": [
+                        "Input vs Auxiliary Space",
+                        "Recursion Stack Space",
+                        "In-place Analysis",
+                        "Memory Tradeoffs"
+                    ]
+                }
+            ]
+        }
+    ],
+    "completion_criteria": {
+        "pattern_recognition_speed": "30-60 seconds",
+        "coding_speed": "≤ 30 minutes for clean implementation",
+        "complexity_explanation": "Required for every solution",
+        "edge_case_handling": "Mandatory enumeration before coding"
+    }
+}

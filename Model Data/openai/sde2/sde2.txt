@@ -1,0 +1,514 @@
+Perfect. Continuing **exactly in the same academic / curriculum-design style**, here is **LEVEL-2 (SDE-2 / Mid-Level Engineer)**.
+
+As before:
+
+* I am **not exposing chain-of-thought**
+* What you see is the **final, deeply reasoned, industry-accurate syllabus**
+* This is **incremental on top of Level-1** (Level-1 mastery is assumed)
+* Focus is on **categorical depth**, not problems
+
+---
+
+# 📘 FAANG INTERVIEW SYLLABUS
+
+## 🔵 LEVEL-2 — SDE-2 / MID-LEVEL ENGINEER
+
+> **Evaluation Goal:**
+> Can the candidate solve **non-trivial algorithmic problems**, reason about **trade-offs**, design **clean components**, and demonstrate **engineering maturity beyond brute force coding**?
+
+---
+
+# 🧩 CATEGORY 1: ADVANCED DATA STRUCTURES
+
+---
+
+## 1.1 Trees — Structural Mastery
+
+### Core Tree Concepts
+
+* Tree terminology (root, leaf, height, depth)
+* Binary trees vs binary search trees
+* Balanced vs unbalanced trees
+* Complete, full, perfect trees
+* Implicit tree representations (arrays)
+
+---
+
+### Traversal Categories
+
+* DFS traversals
+
+  * Preorder
+  * Inorder
+  * Postorder
+* BFS / Level-order traversal
+* Zigzag traversal
+* Boundary traversal
+* Vertical / diagonal traversal
+
+---
+
+### Tree Problem Categories
+
+* Height / depth based problems
+* Path-based problems
+* Lowest Common Ancestor
+* Diameter-type problems
+* Subtree identification
+* Tree comparison (same / mirror)
+* Tree construction from traversals
+* Serialization / deserialization
+* Ancestor-descendant relationships
+
+---
+
+## 1.2 Binary Search Trees (BST)
+
+### BST Properties
+
+* Ordering invariants
+* Search / insert / delete mechanics
+* Successor / predecessor logic
+
+---
+
+### BST Problem Categories
+
+* Validate BST
+* Kth smallest / largest
+* Range queries
+* Floor / ceil problems
+* Convert BST ↔ sorted structure
+* Two-pointer logic on BST
+* Repair corrupted BST
+
+---
+
+## 1.3 Heaps & Priority Queues
+
+---
+
+### Heap Fundamentals
+
+* Min-heap vs max-heap
+* Heap representation
+* Heapify operation
+* Heap construction complexity
+
+---
+
+### Heap Problem Categories
+
+* Top-K elements
+* Kth largest / smallest
+* Merge K sorted structures
+* Running median
+* Task scheduling
+* Greedy selection using heap
+
+---
+
+## 1.4 Tries (Prefix Trees)
+
+---
+
+### Trie Fundamentals
+
+* Node structure
+* Character mapping
+* End-of-word markers
+* Memory vs speed tradeoffs
+
+---
+
+### Trie Problem Categories
+
+* Prefix matching
+* Word search
+* Auto-complete
+* Dictionary validation
+* Longest prefix problems
+* Pattern storage problems
+
+---
+
+# 🧩 CATEGORY 2: GRAPH THEORY (CORE SDE-2 AREA)
+
+---
+
+## 2.1 Graph Representation
+
+* Adjacency list
+* Adjacency matrix
+* Edge list
+* Directed vs undirected graphs
+* Weighted vs unweighted graphs
+
+---
+
+## 2.2 Graph Traversal Categories
+
+---
+
+### BFS-Based Categories
+
+* Level-order traversal
+* Shortest path in unweighted graph
+* Multi-source BFS
+* State-space exploration
+* Grid BFS problems
+
+---
+
+### DFS-Based Categories
+
+* Cycle detection
+* Connected components
+* Path existence
+* Backtracking on graphs
+* Island-type problems
+
+---
+
+## 2.3 Graph Algorithm Categories
+
+---
+
+### Topological Sorting
+
+* DAG concepts
+* Kahn’s algorithm
+* DFS-based topo sort
+* Dependency resolution problems
+
+---
+
+### Shortest Path Algorithms
+
+* Dijkstra (greedy category)
+* Bellman-Ford (negative weights – conceptual)
+* BFS shortest path (unweighted)
+
+---
+
+### Minimum Spanning Tree (Conceptual + Application)
+
+* Kruskal
+* Prim
+* Union-Find dependency
+
+---
+
+## 2.4 Union-Find / Disjoint Set
+
+---
+
+### DSU Fundamentals
+
+* Parent array
+* Path compression
+* Union by rank / size
+
+---
+
+### DSU Problem Categories
+
+* Cycle detection
+* Connectivity queries
+* Component merging
+* Dynamic graph problems
+* Kruskal-based solutions
+
+---
+
+# 🧩 CATEGORY 3: DYNAMIC PROGRAMMING (VERY HIGH SIGNAL)
+
+---
+
+## 3.1 DP Foundations
+
+* Overlapping subproblems
+* Optimal substructure
+* State definition
+* Transition formulation
+* Base case design
+
+---
+
+## 3.2 DP Classification
+
+---
+
+### 1D DP
+
+* Linear DP
+* Fibonacci-type recurrence
+* House robber pattern
+
+---
+
+### 2D DP
+
+* Grid DP
+* Matrix DP
+* Table-based transitions
+
+---
+
+### Knapsack-Style DP
+
+* 0/1 knapsack
+* Unbounded knapsack
+* Subset sum
+* Partition problems
+
+---
+
+### Sequence DP
+
+* LIS
+* LCS
+* Edit distance
+* Palindromic subsequences
+
+---
+
+### Tree DP (Intro)
+
+* DP on trees
+* Bottom-up tree states
+
+---
+
+## 3.3 DP Optimization Concepts
+
+* Space optimization
+* Rolling arrays
+* State pruning
+* Time vs space trade-offs
+
+---
+
+# 🧩 CATEGORY 4: BIT MANIPULATION (MID-LEVEL DEPTH)
+
+---
+
+## 4.1 Bit Representation
+
+* Signed integer representation
+* Two’s complement
+* Overflow behavior
+
+---
+
+## 4.2 Bitwise Techniques
+
+* XOR patterns
+* Bit masking
+* Subset generation using bits
+* Counting bits
+* Lowest set bit tricks
+
+---
+
+## 4.3 Bit Problem Categories
+
+* Single / double occurrence problems
+* Missing / duplicate number problems
+* Bit DP (intro level)
+* State encoding problems
+
+---
+
+# 🧩 CATEGORY 5: GREEDY ALGORITHMS
+
+---
+
+## 5.1 Greedy Foundations
+
+* Local vs global optimum
+* Greedy choice property
+* Proof intuition (exchange argument – conceptual)
+
+---
+
+## 5.2 Greedy Problem Categories
+
+* Interval scheduling
+* Activity selection
+* Resource allocation
+* Scheduling with deadlines
+* Heap + greedy hybrids
+* Greedy on sorted data
+
+---
+
+# 🧩 CATEGORY 6: OBJECT-ORIENTED DESIGN (INTERVIEW LLD)
+
+---
+
+## 6.1 OOP Design Principles
+
+* SOLID principles
+* Composition over inheritance
+* Interface segregation
+* Dependency inversion
+
+---
+
+## 6.2 Class Design Categories
+
+* Entity modeling
+* Relationship modeling
+* State modeling
+* Behavior distribution
+* Responsibility separation
+
+---
+
+## 6.3 Design Pattern Categories (Practical)
+
+* Singleton
+* Factory
+* Builder
+* Strategy
+* Observer
+* Decorator
+
+---
+
+## 6.4 LLD Interview Problem Categories
+
+* Parking systems
+* Rate limiters
+* Cache systems (LLD)
+* Elevator logic
+* Notification systems
+* Game logic modeling
+
+---
+
+# 🧩 CATEGORY 7: SYSTEMS & OS BASICS (APPLIED)
+
+---
+
+## 7.1 Process & Threading
+
+* Processes vs threads
+* Context switching
+* Thread lifecycle
+* User vs kernel threads
+
+---
+
+## 7.2 Concurrency Fundamentals
+
+* Race conditions
+* Mutual exclusion
+* Locks vs semaphores
+* Deadlocks (conditions + avoidance)
+
+---
+
+## 7.3 Memory Basics
+
+* Virtual memory
+* Paging
+* Stack vs heap at OS level
+* Garbage collection intuition
+
+---
+
+# 🧩 CATEGORY 8: DATABASE & STORAGE BASICS
+
+---
+
+## 8.1 Relational Databases
+
+* Tables, rows, columns
+* Primary / foreign keys
+* Indexing basics
+* Normalization intuition
+
+---
+
+## 8.2 Query Concepts
+
+* CRUD operations
+* Joins (conceptual)
+* Query cost intuition
+
+---
+
+## 8.3 NoSQL Concepts (Intro)
+
+* Key-value stores
+* Document stores
+* Trade-offs vs SQL
+
+---
+
+# 🧩 CATEGORY 9: API & BACKEND FUNDAMENTALS
+
+---
+
+## 9.1 API Design Basics
+
+* REST principles
+* HTTP methods
+* Status codes
+* Idempotency
+
+---
+
+## 9.2 Data Handling
+
+* Serialization formats
+* Validation
+* Error handling
+* Pagination
+
+---
+
+# 🧩 CATEGORY 10: ENGINEERING MATURITY SIGNALS
+
+---
+
+## 10.1 Code Quality
+
+* Readability
+* Modularity
+* Testability
+* Defensive programming
+
+---
+
+## 10.2 Interview-Specific Signals
+
+* Trade-off discussion
+* Constraint handling
+* Incremental design
+* Correct abstraction level
+
+---
+
+# ✅ LEVEL-2 COMPLETENESS CRITERIA
+
+A candidate is **FAANG SDE-2 ready** if they can:
+
+* Identify **algorithm class** within 1–2 minutes
+* Combine **multiple patterns** (e.g., DP + hashing)
+* Write clean, extensible code
+* Explain why a solution is optimal
+* Design small systems cleanly
+
+---
+
+## What’s Next (Recommended Order)
+
+1. 🔴 **LEVEL-3 (Senior Engineer) — System Design heavy**
+2. 🧠 **Topic dependency graph (what unlocks what)**
+3. 📅 **12-week Level-2 → Senior transition plan**
+4. ❌ **Why SDE-2 candidates fail senior loops**
+
+Say **“Proceed to Level-3”** when ready.

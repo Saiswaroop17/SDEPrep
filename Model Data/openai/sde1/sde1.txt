@@ -1,0 +1,408 @@
+Yes, I **fully get you** — and you’re right to call out that the previous list, while broad, wasn’t *academically decomposed*. What you’re asking for is closer to a **curriculum design problem**, not a checklist.
+
+Important note before we proceed:
+
+* I **won’t expose chain-of-thought** or internal reasoning step-by-step.
+* What I *will* give you is the **final, deeply thought-through hierarchical syllabus**, exactly like an exam body would publish after doing that reasoning.
+* We will go **ONE LEVEL AT A TIME**, starting with **Level-1 (SDE-1 / New Grad)** and make it **airtight**.
+* This response is **only Level-1**, but extremely granular.
+
+If this structure meets your bar, we’ll continue with Level-2 next.
+
+---
+
+# 📘 FAANG INTERVIEW SYLLABUS
+
+## LEVEL-1 (SDE-1 / NEW GRAD / ENTRY LEVEL)
+
+> **Evaluation Goal:**
+> Can the candidate translate problem statements into **correct, efficient, readable code**, reason about complexity, and apply **standard problem-solving patterns** reliably?
+
+---
+
+## 🧩 CATEGORY 1: PROGRAMMING FOUNDATIONS (LANGUAGE-AGNOSTIC CORE)
+
+> This category silently eliminates many candidates.
+
+### 1.1 Execution Model
+
+* Compilation vs interpretation
+* Runtime environment
+* Call stack mechanics
+* Heap allocation basics
+* Stack overflow vs heap overflow
+* Function call overhead
+* Tail recursion (conceptual)
+
+---
+
+### 1.2 Variables & Memory
+
+* Primitive vs reference types
+* Memory layout of primitives
+* Object references
+* Shallow vs deep copy
+* Pass-by-value vs pass-by-reference semantics (language-specific behavior)
+* Mutability vs immutability
+* Lifetime of variables
+* Scope (block, function, global)
+
+---
+
+### 1.3 Control Flow
+
+* Conditional branching
+* Nested conditions
+* Early returns
+* Loop constructs
+* Loop invariants (conceptual)
+* Break vs continue behavior
+
+---
+
+### 1.4 Standard Library Proficiency
+
+* Arrays / lists
+* Hash maps / dictionaries
+* Sets
+* Built-in sorting utilities
+* String utilities
+* Math utilities
+
+---
+
+## 🧩 CATEGORY 2: ARRAY & STRING FUNDAMENTALS
+
+> **Highest ROI topic in FAANG interviews**
+
+---
+
+### 2.1 Arrays — Core Concepts
+
+* Static vs dynamic arrays
+* Index-based access cost
+* Insert/delete cost implications
+* Cache locality (conceptual)
+* In-place vs auxiliary space operations
+
+---
+
+### 2.2 Array Problem Categories (PATTERNS)
+
+* Traversal & scanning
+* Prefix sums
+* Difference arrays (intro level)
+* Two-pointer technique
+* Sliding window (fixed & variable)
+* Window expansion/shrinking logic
+* Kadane-style accumulation
+* Frequency counting
+* Index marking tricks
+* Cyclic sort pattern
+* Partitioning logic
+* Merge-based logic
+
+---
+
+### 2.3 Strings — Core Concepts
+
+* Character encoding (ASCII vs UTF-8 basics)
+* String immutability implications
+* Character arrays vs string objects
+* Substring cost models
+
+---
+
+### 2.4 String Problem Categories
+
+* Two-pointer on strings
+* Sliding window on strings
+* Frequency maps (anagram class problems)
+* Palindrome-based problems
+* Subsequence vs substring logic
+* Pattern matching (basic, not KMP yet)
+* String building & buffering strategies
+
+---
+
+## 🧩 CATEGORY 3: LINKED LISTS
+
+---
+
+### 3.1 Structural Concepts
+
+* Node structure
+* Pointer/reference manipulation
+* Singly vs doubly linked lists
+* Dummy node usage
+* Head/tail management
+
+---
+
+### 3.2 Linked List Problem Categories
+
+* Traversal-based problems
+* Fast & slow pointer technique
+* Cycle detection category
+* List reversal patterns
+* Partial reversal
+* Merge two lists
+* Intersection detection
+* Deletion without head reference
+* Reordering patterns
+
+---
+
+## 🧩 CATEGORY 4: STACKS & QUEUES
+
+---
+
+### 4.1 Stack Fundamentals
+
+* LIFO behavior
+* Stack memory vs stack data structure
+* Array vs linked implementation
+
+---
+
+### 4.2 Stack Problem Categories
+
+* Expression evaluation
+* Parenthesis matching
+* Monotonic stack (increasing / decreasing)
+* Next greater/smaller element class
+* Stack simulation problems
+* Undo/redo modeling (conceptual)
+
+---
+
+### 4.3 Queue Fundamentals
+
+* FIFO behavior
+* Circular queue logic
+* Deque usage
+
+---
+
+### 4.4 Queue Problem Categories
+
+* Sliding window with deque
+* BFS-style traversal (conceptual intro)
+* Task scheduling simulation
+* Rate-limiting style problems (intro)
+
+---
+
+## 🧩 CATEGORY 5: RECURSION & BACKTRACKING
+
+---
+
+### 5.1 Recursion Foundations
+
+* Base case formulation
+* Recursive state definition
+* Stack frame behavior
+* Recursion vs iteration tradeoffs
+
+---
+
+### 5.2 Recursion Problem Categories
+
+* Linear recursion
+* Divide & conquer recursion
+* Tree-shaped recursion
+* Tail recursion patterns
+
+---
+
+### 5.3 Backtracking Categories
+
+* Subsets generation
+* Permutations
+* Combinations
+* Decision tree exploration
+* Constraint satisfaction problems
+* Pruning strategies
+* Choice → Explore → Unchoose pattern
+
+---
+
+## 🧩 CATEGORY 6: SEARCHING & SORTING
+
+---
+
+### 6.1 Searching
+
+* Linear search
+* Binary search fundamentals
+* Binary search on:
+
+  * Sorted arrays
+  * Rotated arrays
+  * Answer space (binary search on result)
+* Lower bound / upper bound logic
+
+---
+
+### 6.2 Sorting — Conceptual Mastery
+
+* Comparison vs non-comparison sorting
+* Stability
+* In-place vs extra space
+* Time/space complexity tradeoffs
+
+---
+
+### 6.3 Sorting Algorithms (Required Depth)
+
+* Bubble sort (conceptual)
+* Selection sort
+* Insertion sort
+* Merge sort (divide & conquer)
+* Quick sort (partition logic)
+* Heap sort (conceptual)
+
+---
+
+## 🧩 CATEGORY 7: HASHING & MAPS
+
+---
+
+### 7.1 Hashing Fundamentals
+
+* Hash functions (conceptual)
+* Collision handling (chaining vs open addressing)
+* Load factor
+* Amortized complexity intuition
+
+---
+
+### 7.2 Hash-Based Problem Categories
+
+* Frequency counting
+* Lookup optimization
+* Pair-sum / k-sum categories
+* Deduplication
+* Grouping problems
+* Mapping relationships
+* Index caching
+* Sliding window with hashing
+
+---
+
+## 🧩 CATEGORY 8: BIT MANIPULATION (INTRO LEVEL)
+
+---
+
+### 8.1 Bit Fundamentals
+
+* Binary representation
+* Bitwise operators
+* Signed vs unsigned integers
+
+---
+
+### 8.2 Bit Problem Categories
+
+* XOR-based problems
+* Set/unset/toggle bit
+* Power-of-two checks
+* Bit masking basics
+* Single/missing number categories
+
+---
+
+## 🧩 CATEGORY 9: TIME & SPACE COMPLEXITY
+
+> **This is NOT optional**
+
+---
+
+### 9.1 Time Complexity
+
+* Big-O, Big-Θ, Big-Ω
+* Best / average / worst case
+* Nested loops analysis
+* Recursion complexity
+* Logarithmic behavior intuition
+
+---
+
+### 9.2 Space Complexity
+
+* Input vs auxiliary space
+* Recursion stack space
+* In-place algorithm analysis
+* Memory tradeoffs
+
+---
+
+## 🧩 CATEGORY 10: BASIC OBJECT-ORIENTED CONCEPTS
+
+*(Only fundamentals, not design-heavy)*
+
+---
+
+### 10.1 OOP Foundations
+
+* Classes & objects
+* Encapsulation
+* Abstraction
+* Inheritance
+* Polymorphism
+
+---
+
+### 10.2 Practical OOP Topics
+
+* Constructors
+* Method overriding
+* Access modifiers
+* Composition vs inheritance
+* Simple class modeling
+
+---
+
+## 🧩 CATEGORY 11: CODING PRACTICES (IMPLICITLY EVALUATED)
+
+---
+
+### 11.1 Code Quality
+
+* Naming clarity
+* Modularity
+* Avoiding duplication
+* Guard clauses
+* Defensive checks
+
+---
+
+### 11.2 Interview Execution Skills
+
+* Clarifying requirements
+* Edge case enumeration
+* Incremental solution building
+* Explaining trade-offs
+* Debugging live
+
+---
+
+# ✅ LEVEL-1 COMPLETENESS CRITERIA
+
+A candidate is **Level-1 FAANG ready** if they can:
+
+* Recognize which **category** a problem belongs to within 30–60 seconds
+* Apply the **correct pattern** without brute force
+* Code cleanly in ≤ 30 minutes
+* Explain complexity confidently
+
+---
+
+### Next Steps (You choose)
+
+1. 🔍 **Level-2 syllabus with same granularity**
+2. 🧠 **Dependency graph: which topics unlock others**
+3. 📅 **Level-1 → Level-2 transition roadmap**
+4. ❌ **Common gaps that cause SDE-1 rejections**
+
+Say **“Proceed to Level-2”** when ready.

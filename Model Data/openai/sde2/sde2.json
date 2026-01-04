@@ -1,0 +1,223 @@
+{
+    "exam_body": "FAANG Engineering Recruitment",
+    "level": "Level-2 (SDE-2 / Mid-Level Engineer)",
+    "evaluation_goal": "Solve non-trivial algorithmic problems, reason about trade-offs, design clean components, and demonstrate engineering maturity beyond brute-force coding.",
+    "syllabus_modules": [
+        {
+            "module_id": "L2_MOD_01",
+            "module_name": "Advanced Data Structures",
+            "sub_modules": [
+                {
+                    "title": "Trees: Structural Mastery",
+                    "details": [
+                        "Binary vs BST",
+                        "Balanced/Unbalanced (AVL/Red-Black Concepts)",
+                        "Implicit Array Representations"
+                    ],
+                    "traversals": [
+                        "DFS (Pre/In/Post)",
+                        "BFS/Level-order",
+                        "Zigzag",
+                        "Boundary",
+                        "Vertical/Diagonal"
+                    ],
+                    "problem_patterns": [
+                        "LCA",
+                        "Diameter",
+                        "Subtree ID",
+                        "Tree Construction",
+                        "Serialization/Deserialization"
+                    ]
+                },
+                {
+                    "title": "Binary Search Trees (BST)",
+                    "details": [
+                        "Ordering Invariants",
+                        "Successor/Predecessor Logic"
+                    ],
+                    "problem_patterns": [
+                        "Validation",
+                        "Kth Smallest/Largest",
+                        "Range Queries",
+                        "Floor/Ceil",
+                        "BST to Sorted Structure"
+                    ]
+                },
+                {
+                    "title": "Heaps & Priority Queues",
+                    "details": [
+                        "Heapify Complexity",
+                        "Min/Max Representation"
+                    ],
+                    "problem_patterns": [
+                        "Top-K",
+                        "Merge K Sorted",
+                        "Running Median",
+                        "Task Scheduling",
+                        "Greedy Selection"
+                    ]
+                },
+                {
+                    "title": "Tries (Prefix Trees)",
+                    "details": [
+                        "Node Mapping",
+                        "Memory vs Speed Trade-offs"
+                    ],
+                    "problem_patterns": [
+                        "Prefix Matching",
+                        "Word Search",
+                        "Auto-complete",
+                        "Longest Prefix"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "L2_MOD_02",
+            "module_name": "Graph Theory",
+            "sub_modules": [
+                {
+                    "title": "Representation & Traversals",
+                    "details": [
+                        "Adjacency List/Matrix",
+                        "Edge List",
+                        "Directed vs Undirected"
+                    ],
+                    "algorithms": [
+                        "Multi-source BFS",
+                        "State-space Exploration",
+                        "Cycle Detection",
+                        "Backtracking on Graphs",
+                        "Island Problems"
+                    ]
+                },
+                {
+                    "title": "Advanced Graph Algorithms",
+                    "details": [
+                        "Topological Sorting (Kahn's / DFS-based)",
+                        "Shortest Path (Dijkstra, Bellman-Ford)",
+                        "MST (Kruskal, Prim)"
+                    ]
+                },
+                {
+                    "title": "Union-Find (DSU)",
+                    "details": [
+                        "Path Compression",
+                        "Union by Rank/Size"
+                    ],
+                    "problem_patterns": [
+                        "Connectivity Queries",
+                        "Component Merging",
+                        "Dynamic Graphs"
+                    ]
+                }
+            ]
+        },
+        {
+            "module_id": "L2_MOD_03",
+            "module_name": "Dynamic Programming (High Signal)",
+            "foundations": [
+                "Overlapping Subproblems",
+                "Optimal Substructure",
+                "State Definition",
+                "Transition Formulation"
+            ],
+            "classifications": [
+                {
+                    "type": "1D/2D DP",
+                    "examples": [
+                        "Linear Recurrence",
+                        "House Robber",
+                        "Grid/Matrix Transitions"
+                    ]
+                },
+                {
+                    "type": "Knapsack Variants",
+                    "examples": [
+                        "0/1",
+                        "Unbounded",
+                        "Subset Sum",
+                        "Partitioning"
+                    ]
+                },
+                {
+                    "type": "Sequence DP",
+                    "examples": [
+                        "LIS",
+                        "LCS",
+                        "Edit Distance",
+                        "Palindromic Subsequences"
+                    ]
+                },
+                {
+                    "type": "Tree DP Intro",
+                    "examples": [
+                        "Bottom-up Tree States"
+                    ]
+                }
+            ],
+            "optimizations": [
+                "Space Optimization",
+                "Rolling Arrays",
+                "State Pruning"
+            ]
+        },
+        {
+            "module_id": "L2_MOD_04",
+            "module_name": "Object-Oriented Design (LLD)",
+            "principles": [
+                "SOLID",
+                "Composition over Inheritance",
+                "Interface Segregation",
+                "Dependency Inversion"
+            ],
+            "patterns": [
+                "Singleton",
+                "Factory",
+                "Builder",
+                "Strategy",
+                "Observer",
+                "Decorator"
+            ],
+            "interview_scenarios": [
+                "Parking Lot",
+                "Rate Limiter",
+                "Cache System",
+                "Elevator Logic",
+                "Notification System"
+            ]
+        },
+        {
+            "module_id": "L2_MOD_05",
+            "module_name": "Systems, OS & Databases",
+            "topics": [
+                {
+                    "category": "Concurrency",
+                    "details": [
+                        "Context Switching",
+                        "Race Conditions",
+                        "Locks/Semaphores",
+                        "Deadlock Avoidance"
+                    ]
+                },
+                {
+                    "category": "Storage & API",
+                    "details": [
+                        "Indexing Basics",
+                        "Normalization",
+                        "SQL vs NoSQL Trade-offs",
+                        "REST Principles",
+                        "Idempotency",
+                        "Pagination"
+                    ]
+                }
+            ]
+        }
+    ],
+    "completion_criteria": {
+        "algorithm_id_speed": "1-2 minutes",
+        "pattern_synthesis": "Can combine multiple patterns (e.g., DP + Hashing)",
+        "code_extensibility": "Clean, modular implementation",
+        "design_maturity": "Cleanly designs small-scale systems"
+    }
+}

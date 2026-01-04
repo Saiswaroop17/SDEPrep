@@ -1,0 +1,337 @@
+{
+    "syllabus_title": "FAANG SDE-1 (ENTRY LEVEL) - COMPLETE PATTERN-BASED SYLLABUS",
+    "version": "2026.1",
+    "overview": "This syllabus covers ALL topics needed for SDE-1 interviews at FAANG companies, organized by problem-solving patterns and techniques rather than individual problems.",
+    "curriculum": [
+        {
+            "category": "CATEGORY 1: DATA STRUCTURES & ALGORITHMS",
+            "weight": "70-80%",
+            "sections": [
+                {
+                    "id": "1.1",
+                    "title": "ARRAYS & STRINGS",
+                    "subsections": [
+                        {
+                            "id": "1.1.1",
+                            "title": "Array Fundamentals",
+                            "topics": [
+                                "Array operations (access, insertion, deletion)",
+                                "Memory layout and indexing",
+                                "Static vs dynamic arrays",
+                                "Multi-dimensional arrays"
+                            ]
+                        },
+                        {
+                            "id": "1.1.2",
+                            "title": "Two Pointer Technique",
+                            "patterns": [
+                                {
+                                    "name": "Opposite Direction (Convergent)",
+                                    "details": "Moving from both ends toward center",
+                                    "applications": [
+                                        "palindromes",
+                                        "pair sum",
+                                        "container problems"
+                                    ]
+                                },
+                                {
+                                    "name": "Same Direction (Fast-Slow)",
+                                    "details": "Both pointers move forward at different speeds",
+                                    "applications": [
+                                        "remove duplicates",
+                                        "partition arrays",
+                                        "in-place modifications"
+                                    ]
+                                },
+                                {
+                                    "name": "Collision/Meeting Point",
+                                    "details": "Pointers moving from different starts",
+                                    "applications": [
+                                        "merging sorted arrays",
+                                        "intersection problems"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "1.1.3",
+                            "title": "Sliding Window",
+                            "patterns": [
+                                {
+                                    "name": "Fixed Size Window",
+                                    "applications": [
+                                        "subarray sums",
+                                        "window maximums"
+                                    ]
+                                },
+                                {
+                                    "name": "Variable Size Window",
+                                    "applications": [
+                                        "longest/shortest substring",
+                                        "dynamic constraints"
+                                    ]
+                                },
+                                {
+                                    "name": "Monotonic Sliding Window",
+                                    "details": "Using deque to maintain order",
+                                    "applications": [
+                                        "sliding window maximum",
+                                        "min-max problems"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "1.1.4",
+                            "title": "Prefix Sum / Cumulative Sum",
+                            "topics": [
+                                "1D Prefix Sum (Range query optimization)",
+                                "Prefix Sum with HashMap (Tracking running sums, Modulo arithmetic)",
+                                "2D Prefix Sum (Matrix rectangle sum queries)"
+                            ]
+                        },
+                        {
+                            "id": "1.1.5",
+                            "title": "Kadane's Algorithm & Variants",
+                            "topics": [
+                                "Maximum subarray sum",
+                                "Maximum product subarray",
+                                "Circular array variations",
+                                "Constraints with deletion/modification"
+                            ]
+                        },
+                        {
+                            "id": "1.1.8",
+                            "title": "String Pattern Matching",
+                            "topics": [
+                                "Naive pattern search",
+                                "Rolling hash (Rabin-Karp concept)",
+                                "KMP algorithm (pattern preprocessing)",
+                                "Z-algorithm basics"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.2",
+                    "title": "LINKED LISTS",
+                    "subsections": [
+                        {
+                            "id": "1.2.3",
+                            "title": "Fast & Slow Pointer (Floyd's Algorithm)",
+                            "topics": [
+                                "Cycle Detection (Finding start, length, and removal)",
+                                "Finding Middle (Odd/even handling, Median finding)",
+                                "Distance Problems (Nth from end)"
+                            ]
+                        },
+                        {
+                            "id": "1.2.4",
+                            "title": "Reversal Patterns",
+                            "topics": [
+                                "Iterative and Recursive reversal",
+                                "Partial Reversal (Reverse in groups, pairwise swaps)"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.3",
+                    "title": "STACKS & QUEUES",
+                    "subsections": [
+                        {
+                            "id": "1.3.2",
+                            "title": "Stack Applications",
+                            "topics": [
+                                "Expression Evaluation (Infix, prefix, postfix)",
+                                "Parentheses Problems (Balance, validity, generation)",
+                                "Monotonic Stack (Next greater/smaller element, Histogram problems)"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.5",
+                    "title": "TREES",
+                    "subsections": [
+                        {
+                            "id": "1.5.3",
+                            "title": "Tree Traversals (DFS)",
+                            "topics": [
+                                "Inorder: Recursive, Iterative, and Morris Traversal $O(1)$ space",
+                                "Preorder: Recursive, Iterative, and Serialization",
+                                "Postorder: Recursive, Iterative, and Deletion pattern"
+                            ]
+                        },
+                        {
+                            "id": "1.5.7",
+                            "title": "Binary Search Tree (BST)",
+                            "topics": [
+                                "BST Invariant (In-order sorted sequence)",
+                                "Operations: Search, Insertion, Deletion",
+                                "Validation and Construction from arrays/traversals"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.7",
+                    "title": "GRAPHS",
+                    "subsections": [
+                        {
+                            "id": "1.7.5",
+                            "title": "Topological Sort",
+                            "topics": [
+                                "DFS-based (Post-order collection)",
+                                "Kahn's Algorithm (BFS-based, In-degree calculation)",
+                                "Applications: Dependency resolution, Course prerequisites"
+                            ]
+                        },
+                        {
+                            "id": "1.7.9",
+                            "title": "Union-Find (Disjoint Set)",
+                            "topics": [
+                                "Find with path compression",
+                                "Union by rank/size",
+                                "Applications: Dynamic connectivity, Cycle detection"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.10",
+                    "title": "DYNAMIC PROGRAMMING",
+                    "subsections": [
+                        {
+                            "id": "1.10.3",
+                            "title": "Knapsack Patterns",
+                            "topics": [
+                                "0/1 Knapsack (Subset sum, Target sum)",
+                                "Unbounded Knapsack (Coin change, Rod cutting)"
+                            ]
+                        },
+                        {
+                            "id": "1.10.5",
+                            "title": "Longest Increasing Subsequence (LIS) Pattern",
+                            "topics": [
+                                "$O(n^2)$ approach",
+                                "$O(n \\log n)$ with binary search",
+                                "Russian doll envelopes"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 2: SYSTEM DESIGN & OOP",
+            "weight": "10-15%",
+            "sections": [
+                {
+                    "id": "2.1",
+                    "title": "Object-Oriented Programming (OOP)",
+                    "topics": [
+                        "Four Pillars: Encapsulation, Abstraction, Inheritance, Polymorphism",
+                        "SOLID Principles",
+                        "Design Patterns (Singleton, Factory, Builder, Observer, Strategy)"
+                    ]
+                },
+                {
+                    "id": "2.2",
+                    "title": "Low-Level Design (LLD)",
+                    "topics": [
+                        "Class Design & UML",
+                        "Problem Sets: Parking Lot, Elevator System, Vending Machine"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 3: COMPUTER SCIENCE FUNDAMENTALS",
+            "weight": "5-10%",
+            "sections": [
+                {
+                    "id": "3.1",
+                    "title": "Operating Systems",
+                    "topics": [
+                        "Process vs Thread",
+                        "Concurrency (Mutex, Semaphores, Deadlock)",
+                        "Memory Management (Paging, Virtual Memory, Stack vs Heap)"
+                    ]
+                },
+                {
+                    "id": "3.3",
+                    "title": "Database Management Systems",
+                    "topics": [
+                        "SQL Queries (Joins, Aggregates, Subqueries)",
+                        "Normalization (1NF, 2NF, 3NF)",
+                        "ACID Properties",
+                        "Indexing (B-trees)"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 5: BEHAVIORAL & SOFT SKILLS",
+            "weight": "15-20%",
+            "sections": [
+                {
+                    "id": "5.1",
+                    "title": "STAR Method",
+                    "details": "Situation, Task, Action, Result"
+                },
+                {
+                    "id": "5.3",
+                    "title": "Company-Specific Principles",
+                    "principles": [
+                        "Amazon Leadership Principles (14)",
+                        "Googleyness",
+                        "Meta: Move Fast, Focus on Impact"
+                    ]
+                }
+            ]
+        }
+    ],
+    "preparation_strategy": {
+        "phases": [
+            {
+                "weeks": "1-4",
+                "focus": "Foundations & Easy problems",
+                "target_count": "50-100"
+            },
+            {
+                "weeks": "5-8",
+                "focus": "Pattern Recognition & Medium problems",
+                "target_count": "100-150"
+            },
+            {
+                "weeks": "9-10",
+                "focus": "Advanced Topics (DP, Graphs, System Design)",
+                "target_count": "50-75"
+            },
+            {
+                "weeks": "11-12",
+                "focus": "Mock Interviews & Behavioral Prep"
+            }
+        ],
+        "problem_distribution": {
+            "easy": "30%",
+            "medium": "60%",
+            "hard": "10%",
+            "total_target": "250-350 problems"
+        }
+    },
+    "resources": {
+        "platforms": [
+            "LeetCode",
+            "HackerRank",
+            "CodeSignal",
+            "InterviewBit"
+        ],
+        "books": [
+            "Cracking the Coding Interview",
+            "Elements of Programming Interviews",
+            "Introduction to Algorithms (CLRS)"
+        ]
+    }
+}

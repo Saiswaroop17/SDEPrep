@@ -1,0 +1,776 @@
+{
+    "syllabus_title": "FAANG SDE-2 (MID-LEVEL) - COMPLETE PATTERN-BASED SYLLABUS",
+    "version": "2026.1",
+    "overview": "This syllabus covers ALL topics needed for SDE-2 interviews at FAANG companies. SDE-2 interviews emphasize advanced algorithms, system design, low-level design, and production-grade thinking. Candidates are expected to demonstrate 3-5 years of experience through deeper problem-solving and architectural awareness.",
+    "interview_expectation": "Can you solve complex problems, design components, and write production-grade logic?",
+    "curriculum": [
+        {
+            "category": "CATEGORY 1: ADVANCED DATA STRUCTURES & ALGORITHMS",
+            "weight": "50-60%",
+            "sections": [
+                {
+                    "id": "1.1",
+                    "title": "ADVANCED DATA STRUCTURES",
+                    "subsections": [
+                        {
+                            "id": "1.1.1",
+                            "title": "Trie (Prefix Tree)",
+                            "topics": [
+                                "Trie node structure and implementation",
+                                "Insert, search, and startsWith operations O(m)",
+                                "Delete operation with cleanup",
+                                "Space optimization techniques"
+                            ],
+                            "applications": [
+                                "Autocomplete systems",
+                                "Spell checkers",
+                                "IP routing (longest prefix match)",
+                                "Word search problems",
+                                "Maximum XOR of two numbers"
+                            ]
+                        },
+                        {
+                            "id": "1.1.2",
+                            "title": "Segment Tree",
+                            "topics": [
+                                "Tree construction from array O(n)",
+                                "Range queries (sum, min, max) O(log n)",
+                                "Point updates O(log n)",
+                                "Lazy propagation for range updates"
+                            ],
+                            "applications": [
+                                "Range minimum/maximum queries",
+                                "Range sum queries with updates",
+                                "Kth element in a range",
+                                "Count of elements in a range"
+                            ]
+                        },
+                        {
+                            "id": "1.1.3",
+                            "title": "Fenwick Tree (Binary Indexed Tree)",
+                            "topics": [
+                                "BIT structure and indexing",
+                                "Prefix sum queries O(log n)",
+                                "Point updates O(log n)",
+                                "Range updates with BIT"
+                            ]
+                        },
+                        {
+                            "id": "1.1.4",
+                            "title": "Self-Balancing Trees",
+                            "patterns": [
+                                {
+                                    "name": "AVL Tree",
+                                    "topics": [
+                                        "Balance factor calculation",
+                                        "Rotations: LL, RR, LR, RL",
+                                        "Insertion and deletion with rebalancing",
+                                        "Comparison with Red-Black trees"
+                                    ]
+                                },
+                                {
+                                    "name": "B-Tree / B+ Tree (Conceptual)",
+                                    "topics": [
+                                        "Multi-way tree properties",
+                                        "Node splitting and merging",
+                                        "Why used in databases and file systems",
+                                        "B-tree vs B+ tree differences"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.2",
+                    "title": "ADVANCED GRAPH ALGORITHMS",
+                    "subsections": [
+                        {
+                            "id": "1.2.1",
+                            "title": "Shortest Path Algorithms",
+                            "patterns": [
+                                {
+                                    "name": "Dijkstra's Algorithm",
+                                    "topics": [
+                                        "Priority queue implementation O(E log V)",
+                                        "Non-negative edge weights requirement",
+                                        "Path reconstruction",
+                                        "Applications: GPS, network routing"
+                                    ]
+                                },
+                                {
+                                    "name": "Bellman-Ford Algorithm",
+                                    "topics": [
+                                        "Handling negative edge weights",
+                                        "Negative cycle detection",
+                                        "O(VE) complexity"
+                                    ]
+                                },
+                                {
+                                    "name": "Floyd-Warshall Algorithm",
+                                    "topics": [
+                                        "All-pairs shortest paths",
+                                        "O(V³) dynamic programming approach",
+                                        "Transitive closure"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "1.2.2",
+                            "title": "Minimum Spanning Tree",
+                            "patterns": [
+                                {
+                                    "name": "Prim's Algorithm",
+                                    "topics": [
+                                        "Greedy approach from arbitrary vertex",
+                                        "Priority queue implementation",
+                                        "Dense graph preference"
+                                    ]
+                                },
+                                {
+                                    "name": "Kruskal's Algorithm",
+                                    "topics": [
+                                        "Edge sorting approach",
+                                        "Union-Find for cycle detection",
+                                        "Sparse graph preference"
+                                    ]
+                                }
+                            ],
+                            "applications": [
+                                "Network design",
+                                "Clustering algorithms",
+                                "Approximation for TSP"
+                            ]
+                        },
+                        {
+                            "id": "1.2.3",
+                            "title": "Advanced Graph Problems",
+                            "topics": [
+                                "Strongly connected components (Kosaraju, Tarjan)",
+                                "Articulation points and bridges",
+                                "Bipartite graph checking",
+                                "Graph coloring (basic)",
+                                "Eulerian and Hamiltonian paths"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.3",
+                    "title": "ADVANCED DYNAMIC PROGRAMMING",
+                    "subsections": [
+                        {
+                            "id": "1.3.1",
+                            "title": "Bitmask DP",
+                            "topics": [
+                                "State compression with bitmasks",
+                                "Subset iteration using bits",
+                                "Traveling Salesman Problem (TSP)",
+                                "Assignment problems"
+                            ],
+                            "complexity_note": "Suitable for n ≤ 20-25 elements"
+                        },
+                        {
+                            "id": "1.3.2",
+                            "title": "Digit DP",
+                            "topics": [
+                                "Counting numbers with digit constraints",
+                                "Tight constraint handling",
+                                "Range queries [L, R] via f(R) - f(L-1)",
+                                "Digit sum problems"
+                            ]
+                        },
+                        {
+                            "id": "1.3.3",
+                            "title": "Interval DP",
+                            "topics": [
+                                "dp[l][r] state definition",
+                                "Interval splitting transitions",
+                                "Matrix chain multiplication",
+                                "Optimal game strategies",
+                                "Palindrome partitioning"
+                            ]
+                        },
+                        {
+                            "id": "1.3.4",
+                            "title": "Tree DP",
+                            "topics": [
+                                "Post-order DFS for bottom-up computation",
+                                "State at each node from children",
+                                "Rerooting technique",
+                                "House Robber III pattern"
+                            ]
+                        },
+                        {
+                            "id": "1.3.5",
+                            "title": "DP Optimization",
+                            "topics": [
+                                "Space optimization (rolling array)",
+                                "State reduction techniques",
+                                "Divide and conquer optimization (conceptual)",
+                                "Monotonic deque optimization"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1.4",
+                    "title": "ADVANCED STRING ALGORITHMS",
+                    "subsections": [
+                        {
+                            "id": "1.4.1",
+                            "title": "Pattern Matching Algorithms",
+                            "topics": [
+                                "KMP Algorithm (failure function)",
+                                "Rabin-Karp (rolling hash)",
+                                "Z-Algorithm"
+                            ]
+                        },
+                        {
+                            "id": "1.4.2",
+                            "title": "Advanced String Structures",
+                            "topics": [
+                                "Suffix arrays (conceptual)",
+                                "Longest common prefix (LCP) array",
+                                "Manacher's algorithm for palindromes"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 2: SYSTEM DESIGN",
+            "weight": "20-25%",
+            "sections": [
+                {
+                    "id": "2.1",
+                    "title": "SYSTEM DESIGN FUNDAMENTALS",
+                    "subsections": [
+                        {
+                            "id": "2.1.1",
+                            "title": "Requirements & Estimation",
+                            "topics": [
+                                "Functional vs Non-functional requirements",
+                                "Back-of-envelope calculations",
+                                "QPS, storage, bandwidth estimation",
+                                "Read vs Write heavy systems"
+                            ]
+                        },
+                        {
+                            "id": "2.1.2",
+                            "title": "Scalability Concepts",
+                            "topics": [
+                                "Vertical vs Horizontal scaling",
+                                "Stateless vs Stateful services",
+                                "CAP theorem understanding",
+                                "Consistency models (strong, eventual)"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "2.2",
+                    "title": "CORE SYSTEM COMPONENTS",
+                    "subsections": [
+                        {
+                            "id": "2.2.1",
+                            "title": "Load Balancing",
+                            "patterns": [
+                                {
+                                    "name": "Algorithms",
+                                    "topics": [
+                                        "Round Robin (simple, weighted)",
+                                        "Least Connections",
+                                        "IP Hash",
+                                        "Consistent Hashing"
+                                    ]
+                                },
+                                {
+                                    "name": "Types",
+                                    "topics": [
+                                        "Layer 4 (Transport) vs Layer 7 (Application)",
+                                        "Hardware vs Software load balancers",
+                                        "Health checks and failover"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "2.2.2",
+                            "title": "Caching",
+                            "patterns": [
+                                {
+                                    "name": "Caching Strategies",
+                                    "topics": [
+                                        "Cache-Aside (Lazy Loading)",
+                                        "Write-Through",
+                                        "Write-Back (Write-Behind)",
+                                        "Read-Through"
+                                    ]
+                                },
+                                {
+                                    "name": "Eviction Policies",
+                                    "topics": [
+                                        "LRU (Least Recently Used)",
+                                        "LFU (Least Frequently Used)",
+                                        "FIFO, TTL-based expiration"
+                                    ]
+                                },
+                                {
+                                    "name": "Cache Placement",
+                                    "topics": [
+                                        "Client-side caching",
+                                        "CDN for static content",
+                                        "Application-level (Redis, Memcached)",
+                                        "Database query cache"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "2.2.3",
+                            "title": "Database Design",
+                            "patterns": [
+                                {
+                                    "name": "SQL vs NoSQL",
+                                    "topics": [
+                                        "When to use relational databases",
+                                        "Types: Key-Value, Document, Columnar, Graph",
+                                        "ACID vs BASE properties"
+                                    ]
+                                },
+                                {
+                                    "name": "Sharding",
+                                    "topics": [
+                                        "Horizontal partitioning",
+                                        "Shard key selection",
+                                        "Range-based vs Hash-based sharding",
+                                        "Hotspot prevention"
+                                    ]
+                                },
+                                {
+                                    "name": "Replication",
+                                    "topics": [
+                                        "Master-Slave replication",
+                                        "Master-Master replication",
+                                        "Synchronous vs Asynchronous replication"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "2.2.4",
+                            "title": "Message Queues & Async Processing",
+                            "topics": [
+                                "Pub/Sub vs Point-to-Point",
+                                "Message ordering guarantees",
+                                "At-least-once vs At-most-once vs Exactly-once delivery",
+                                "Backpressure handling",
+                                "Dead letter queues"
+                            ]
+                        },
+                        {
+                            "id": "2.2.5",
+                            "title": "API Design",
+                            "topics": [
+                                "REST principles and conventions",
+                                "Pagination, filtering, sorting",
+                                "Rate limiting at API level",
+                                "Versioning strategies",
+                                "GraphQL basics (conceptual)"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "2.3",
+                    "title": "COMMON SYSTEM DESIGN PROBLEMS",
+                    "problems": [
+                        "URL Shortener (TinyURL)",
+                        "Rate Limiter",
+                        "Web Crawler",
+                        "Notification System",
+                        "News Feed / Timeline",
+                        "Chat Application (basic)"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 3: LOW-LEVEL DESIGN (LLD)",
+            "weight": "10-15%",
+            "sections": [
+                {
+                    "id": "3.1",
+                    "title": "OBJECT-ORIENTED DESIGN PRINCIPLES",
+                    "subsections": [
+                        {
+                            "id": "3.1.1",
+                            "title": "SOLID Principles (Deep Dive)",
+                            "topics": [
+                                "Single Responsibility Principle",
+                                "Open-Closed Principle",
+                                "Liskov Substitution Principle",
+                                "Interface Segregation Principle",
+                                "Dependency Inversion Principle"
+                            ]
+                        },
+                        {
+                            "id": "3.1.2",
+                            "title": "Design Patterns",
+                            "patterns": [
+                                {
+                                    "name": "Creational Patterns",
+                                    "topics": [
+                                        "Singleton (thread-safe implementations)",
+                                        "Factory Method & Abstract Factory",
+                                        "Builder Pattern",
+                                        "Prototype Pattern"
+                                    ]
+                                },
+                                {
+                                    "name": "Structural Patterns",
+                                    "topics": [
+                                        "Adapter Pattern",
+                                        "Decorator Pattern",
+                                        "Facade Pattern",
+                                        "Proxy Pattern"
+                                    ]
+                                },
+                                {
+                                    "name": "Behavioral Patterns",
+                                    "topics": [
+                                        "Strategy Pattern",
+                                        "Observer Pattern",
+                                        "Command Pattern",
+                                        "State Pattern",
+                                        "Chain of Responsibility"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "3.2",
+                    "title": "LLD PROBLEM PATTERNS",
+                    "subsections": [
+                        {
+                            "id": "3.2.1",
+                            "title": "Cache Design (LRU Cache)",
+                            "topics": [
+                                "HashMap + Doubly Linked List implementation",
+                                "O(1) get and put operations",
+                                "Thread-safe LRU cache",
+                                "Eviction policies (LRU, LFU)"
+                            ]
+                        },
+                        {
+                            "id": "3.2.2",
+                            "title": "Rate Limiter Design",
+                            "patterns": [
+                                {
+                                    "name": "Algorithms",
+                                    "topics": [
+                                        "Fixed Window Counter",
+                                        "Sliding Window Log",
+                                        "Sliding Window Counter",
+                                        "Token Bucket",
+                                        "Leaky Bucket"
+                                    ]
+                                },
+                                {
+                                    "name": "Design Considerations",
+                                    "topics": [
+                                        "User identification (API key, IP)",
+                                        "Configurable limits per user",
+                                        "Thread-safe counter updates",
+                                        "Distributed rate limiting concepts"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "3.2.3",
+                            "title": "Message Queue / Pub-Sub Design",
+                            "topics": [
+                                "Topic and subscriber management",
+                                "Producer and consumer interfaces",
+                                "Thread-safe message delivery",
+                                "Message ordering within partitions"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "3.3",
+                    "title": "COMMON LLD PROBLEMS",
+                    "problems": [
+                        "Parking Lot System",
+                        "Elevator System",
+                        "Library Management System",
+                        "Movie Ticket Booking System",
+                        "File System Design",
+                        "Snake & Ladder Game",
+                        "Tic-Tac-Toe",
+                        "Chess Game (basic)",
+                        "Logging Framework",
+                        "Connection Pool"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 4: CONCURRENCY & MULTITHREADING",
+            "weight": "5-10%",
+            "sections": [
+                {
+                    "id": "4.1",
+                    "title": "CONCURRENCY FUNDAMENTALS",
+                    "subsections": [
+                        {
+                            "id": "4.1.1",
+                            "title": "Core Concepts",
+                            "topics": [
+                                "Process vs Thread",
+                                "Concurrency vs Parallelism",
+                                "Thread lifecycle and states",
+                                "Context switching",
+                                "Race conditions and critical sections"
+                            ]
+                        },
+                        {
+                            "id": "4.1.2",
+                            "title": "Synchronization Primitives",
+                            "topics": [
+                                "Mutex and locks",
+                                "Semaphores (binary and counting)",
+                                "Synchronized keyword/blocks",
+                                "ReentrantLock vs synchronized",
+                                "Condition variables (wait, notify, notifyAll)"
+                            ]
+                        },
+                        {
+                            "id": "4.1.3",
+                            "title": "Thread Safety",
+                            "topics": [
+                                "Volatile keyword and visibility",
+                                "Atomic operations and classes",
+                                "Thread-safe collections (ConcurrentHashMap)",
+                                "Immutability for thread safety"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "4.2",
+                    "title": "CONCURRENCY PATTERNS",
+                    "subsections": [
+                        {
+                            "id": "4.2.1",
+                            "title": "Producer-Consumer Problem",
+                            "topics": [
+                                "Bounded buffer problem",
+                                "Solution with semaphores",
+                                "Solution with condition variables",
+                                "BlockingQueue abstraction"
+                            ]
+                        },
+                        {
+                            "id": "4.2.2",
+                            "title": "Thread Pools",
+                            "topics": [
+                                "Why use thread pools (resource management)",
+                                "ExecutorService framework",
+                                "Types: Fixed, Cached, Scheduled",
+                                "Runnable vs Callable",
+                                "Future and CompletableFuture"
+                            ]
+                        },
+                        {
+                            "id": "4.2.3",
+                            "title": "Readers-Writers Problem",
+                            "topics": [
+                                "Multiple readers, single writer",
+                                "ReadWriteLock implementation",
+                                "Starvation considerations"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "4.3",
+                    "title": "DEADLOCK",
+                    "subsections": [
+                        {
+                            "id": "4.3.1",
+                            "title": "Deadlock Fundamentals",
+                            "topics": [
+                                "Four necessary conditions (Coffman)",
+                                "- Mutual Exclusion",
+                                "- Hold and Wait",
+                                "- No Preemption",
+                                "- Circular Wait"
+                            ]
+                        },
+                        {
+                            "id": "4.3.2",
+                            "title": "Deadlock Prevention & Handling",
+                            "topics": [
+                                "Lock ordering strategy",
+                                "Lock timeout (tryLock)",
+                                "Avoiding nested locks",
+                                "Deadlock detection tools (jstack)",
+                                "Livelock vs Starvation"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 5: COMPUTER SCIENCE FUNDAMENTALS",
+            "weight": "5-10%",
+            "sections": [
+                {
+                    "id": "5.1",
+                    "title": "OPERATING SYSTEMS",
+                    "topics": [
+                        "Process scheduling algorithms",
+                        "Memory management (paging, virtual memory)",
+                        "File system concepts",
+                        "IPC mechanisms (pipes, shared memory, sockets)"
+                    ]
+                },
+                {
+                    "id": "5.2",
+                    "title": "DATABASE CONCEPTS",
+                    "topics": [
+                        "ACID properties deep dive",
+                        "Transaction isolation levels",
+                        "Indexing (B-tree, hash indexes)",
+                        "Query optimization basics",
+                        "Locking and MVCC"
+                    ]
+                },
+                {
+                    "id": "5.3",
+                    "title": "NETWORKING",
+                    "topics": [
+                        "TCP vs UDP",
+                        "HTTP/HTTPS basics",
+                        "DNS resolution",
+                        "WebSocket for real-time communication"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "CATEGORY 6: BEHAVIORAL & LEADERSHIP",
+            "weight": "15-20%",
+            "sections": [
+                {
+                    "id": "6.1",
+                    "title": "STAR METHOD (Advanced)",
+                    "topics": [
+                        "Crafting stories for mid-level impact",
+                        "Demonstrating ownership and initiative",
+                        "Cross-team collaboration examples",
+                        "Mentorship and code review impact"
+                    ]
+                },
+                {
+                    "id": "6.2",
+                    "title": "SDE-2 LEVEL EXPECTATIONS",
+                    "topics": [
+                        "Independent project ownership",
+                        "Technical decision making",
+                        "Influencing without authority",
+                        "Handling ambiguity",
+                        "Driving projects to completion"
+                    ]
+                },
+                {
+                    "id": "6.3",
+                    "title": "COMPANY-SPECIFIC PRINCIPLES",
+                    "principles": [
+                        "Amazon: 16 Leadership Principles (with examples)",
+                        "Google: Googleyness and problem-solving approach",
+                        "Meta: Move Fast, Focus on Impact, Be Bold",
+                        "Microsoft: Growth Mindset"
+                    ]
+                }
+            ]
+        }
+    ],
+    "preparation_strategy": {
+        "phases": [
+            {
+                "weeks": "1-3",
+                "focus": "Review SDE-1 fundamentals, fill gaps",
+                "activities": [
+                    "Revise core DS&A",
+                    "Time complexity mastery"
+                ]
+            },
+            {
+                "weeks": "4-7",
+                "focus": "Advanced Algorithms & Patterns",
+                "activities": [
+                    "Advanced DP",
+                    "Graph algorithms",
+                    "Tries, Segment Trees"
+                ],
+                "target_count": "100-150 medium/hard problems"
+            },
+            {
+                "weeks": "8-10",
+                "focus": "System Design & LLD",
+                "activities": [
+                    "Study system design components",
+                    "Practice 5-10 LLD problems",
+                    "Design 5-7 systems"
+                ]
+            },
+            {
+                "weeks": "11-12",
+                "focus": "Mock Interviews & Behavioral",
+                "activities": [
+                    "Full mock interviews",
+                    "STAR story preparation",
+                    "Company-specific research"
+                ]
+            }
+        ],
+        "problem_distribution": {
+            "easy": "10%",
+            "medium": "60%",
+            "hard": "30%",
+            "total_target": "200-300 problems"
+        }
+    },
+    "resources": {
+        "algorithms": [
+            "LeetCode (company-tagged, medium/hard)",
+            "NeetCode 150",
+            "Educative: Grokking the Coding Interview"
+        ],
+        "system_design": [
+            "Grokking the System Design Interview",
+            "System Design Primer (GitHub)",
+            "Designing Data-Intensive Applications (book)"
+        ],
+        "lld": [
+            "Head First Design Patterns",
+            "Refactoring Guru",
+            "Practice LLD problems on GitHub repos"
+        ],
+        "books": [
+            "Cracking the Coding Interview",
+            "Elements of Programming Interviews",
+            "System Design Interview (Alex Xu)"
+        ]
+    }
+}

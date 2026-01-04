@@ -1,0 +1,1168 @@
+# FAANG SDE-1 (ENTRY LEVEL) - COMPLETE PATTERN-BASED SYLLABUS
+
+## Overview
+This syllabus covers ALL topics needed for SDE-1 interviews at FAANG companies, organized by problem-solving patterns and techniques rather than individual problems.
+
+---
+
+## CATEGORY 1: DATA STRUCTURES & ALGORITHMS (70-80% Weight)
+
+### 1.1 ARRAYS & STRINGS
+
+#### 1.1.1 Array Fundamentals
+- Array operations (access, insertion, deletion)
+- Memory layout and indexing
+- Static vs dynamic arrays
+- Multi-dimensional arrays
+
+#### 1.1.2 Two Pointer Technique
+**Opposite Direction (Convergent):**
+- Moving from both ends toward center
+- Applications: palindromes, pair sum, container problems
+
+**Same Direction (Fast-Slow):**
+- Both pointers move forward at different speeds
+- Applications: remove duplicates, partition arrays, in-place modifications
+
+**Collision/Meeting Point:**
+- Pointers moving from different starts
+- Applications: merging sorted arrays, intersection problems
+
+#### 1.1.3 Sliding Window
+**Fixed Size Window:**
+- Window size remains constant
+- Applications: subarray sums, window maximums
+
+**Variable Size Window:**
+- Window expands and shrinks
+- Applications: longest/shortest substring, dynamic constraints
+
+**Monotonic Sliding Window:**
+- Using deque to maintain order
+- Applications: sliding window maximum, min-max problems
+
+#### 1.1.4 Prefix Sum / Cumulative Sum
+**1D Prefix Sum:**
+- Building cumulative arrays
+- Range query optimization
+- Subarray sum calculations
+
+**Prefix Sum with HashMap:**
+- Tracking running sums
+- Count-based problems
+- Modulo arithmetic applications
+
+**2D Prefix Sum (Matrix):**
+- Rectangle sum queries
+- Submatrix operations
+
+#### 1.1.5 Kadane's Algorithm & Variants
+- Maximum subarray sum
+- Maximum product subarray
+- Circular array variations
+- With deletion/modification constraints
+
+#### 1.1.6 Array Manipulation Patterns
+- Rotation and reversal
+- Rearrangement problems
+- Sorting-based transformations
+- Next/previous permutation
+- Partition schemes
+
+#### 1.1.7 String Fundamentals
+- String immutability concepts
+- Character array operations
+- String comparison techniques
+
+#### 1.1.8 String Pattern Matching
+**Basic Matching:**
+- Naive pattern search
+- Substring search
+
+**Advanced Patterns:**
+- Rolling hash (Rabin-Karp concept)
+- KMP algorithm (pattern preprocessing)
+- Z-algorithm basics
+
+#### 1.1.9 Palindrome Patterns
+- Two-pointer verification
+- Expand around center
+- Manacher's algorithm (concept)
+- Palindromic subsequences
+- Minimum cuts/partitions
+
+#### 1.1.10 Anagram & Character Frequency
+- Frequency counting with arrays/hashmaps
+- Anagram detection and grouping
+- Character window problems
+
+#### 1.1.11 Subsequence & Substring
+- Difference between subsequence and substring
+- Longest common patterns
+- Matching and counting patterns
+
+---
+
+### 1.2 LINKED LISTS
+
+#### 1.2.1 Linked List Fundamentals
+- Node structure (singly, doubly, circular)
+- Traversal techniques
+- Memory management concepts
+
+#### 1.2.2 Basic Operations
+- Insertion (beginning, end, position)
+- Deletion (by value, by position)
+- Search and access patterns
+
+#### 1.2.3 Fast & Slow Pointer (Floyd's Algorithm)
+**Cycle Detection:**
+- Detecting loops
+- Finding cycle start
+- Calculating cycle length
+- Loop removal
+
+**Finding Middle:**
+- Odd/even length handling
+- Splitting lists
+- Median finding
+
+**Distance Problems:**
+- Nth from end
+- Specific position finding
+
+#### 1.2.4 Reversal Patterns
+**Basic Reversal:**
+- Iterative reversal
+- Recursive reversal
+
+**Partial Reversal:**
+- Reverse in groups
+- Reverse between positions
+- Alternating reversals
+- Pairwise swaps
+
+#### 1.2.5 Merging Patterns
+- Two sorted lists merge
+- K-way merge
+- Merge sort on linked lists
+
+#### 1.2.6 List Manipulation
+- Rearrangement (odd-even, reordering)
+- Partitioning around value
+- Intersection and union
+- Duplicate removal
+
+#### 1.2.7 Advanced Patterns
+- Random pointer copying
+- Arithmetic on list numbers
+- Flattening multilevel lists
+
+#### 1.2.8 Doubly Linked List
+- Bidirectional traversal
+- Efficient insertion/deletion
+- Reverse operations
+
+#### 1.2.9 Circular Linked List
+- Circular traversal
+- Breaking/creating cycles
+- Josephus problem pattern
+
+---
+
+### 1.3 STACKS & QUEUES
+
+#### 1.3.1 Stack Fundamentals
+- LIFO principle
+- Implementation (array vs linked list)
+- Push, pop, peek operations
+
+#### 1.3.2 Stack Applications
+**Expression Evaluation:**
+- Infix, prefix, postfix conversions
+- Expression parsing
+- Calculator implementation
+
+**Parentheses Problems:**
+- Balance checking
+- Validity verification
+- Generation of valid combinations
+- Minimum additions/removals
+
+**Monotonic Stack:**
+- Next greater/smaller element
+- Previous greater/smaller element
+- Histogram problems
+- Stock span pattern
+- Subarray min/max problems
+
+#### 1.3.3 Stack Design Patterns
+- Min/max stack (O(1) retrieval)
+- Multiple stacks in single array
+- Stack sorting
+- Special stack operations
+
+#### 1.3.4 Queue Fundamentals
+- FIFO principle
+- Implementation techniques
+- Enqueue, dequeue operations
+
+#### 1.3.5 Queue Variants
+**Circular Queue:**
+- Efficient space utilization
+- Full/empty detection
+
+**Deque (Double-Ended Queue):**
+- Operations at both ends
+- Sliding window applications
+
+**Priority Queue (Introduction):**
+- Concept overview
+- (Detailed in Heaps section)
+
+#### 1.3.6 Queue Applications
+- Level-order traversal
+- BFS pattern
+- Stream processing
+- First non-repeating character pattern
+- Number generation patterns
+
+#### 1.3.7 Stack-Queue Interconversion
+- Queue using stacks
+- Stack using queues
+- Reversals and transformations
+
+---
+
+### 1.4 HASH TABLES & SETS
+
+#### 1.4.1 Hashing Fundamentals
+- Hash function design
+- Load factor concept
+- Rehashing strategy
+
+#### 1.4.2 Collision Resolution
+**Chaining:**
+- Linked list chaining
+- Dynamic array chaining
+
+**Open Addressing:**
+- Linear probing
+- Quadratic probing
+- Double hashing
+
+#### 1.4.3 HashMap Operations
+- Insert/update/delete/search
+- Time complexity analysis
+
+#### 1.4.4 HashSet Operations
+- Add/remove/contains
+- Set operations (union, intersection, difference)
+
+#### 1.4.5 Hash-Based Patterns
+**Frequency Counting:**
+- Character/element frequencies
+- Most/least frequent elements
+- Frequency-based sorting
+- Top K frequent pattern
+
+**Sum Patterns:**
+- Two sum variations
+- Three sum, four sum
+- Pair counting
+- Subarray sum problems
+
+**Subarray Problems:**
+- Running sum with hashmap
+- Longest subarray patterns
+- Count subarrays with conditions
+- Zero-sum subarrays
+
+**Anagram Patterns:**
+- Anagram detection
+- Grouping anagrams
+- Finding all anagrams
+
+**Sequence Problems:**
+- Longest consecutive sequence
+- Duplicate detection
+- Missing/extra elements
+
+#### 1.4.6 Design Patterns
+- Custom HashMap/HashSet
+- LRU Cache
+- LFU Cache
+- Time-based storage
+
+---
+
+### 1.5 TREES
+
+#### 1.5.1 Tree Fundamentals
+- Tree terminology (root, leaf, height, depth)
+- Tree types (binary, n-ary, complete, full, perfect)
+- Tree properties and characteristics
+
+#### 1.5.2 Binary Tree Basics
+- Node structure
+- Tree representation
+- Parent-child relationships
+
+#### 1.5.3 Tree Traversals (DFS)
+**Inorder (Left-Root-Right):**
+- Recursive implementation
+- Iterative with stack
+- Morris traversal (O(1) space)
+- BST sorted order application
+
+**Preorder (Root-Left-Right):**
+- Recursive implementation
+- Iterative with stack
+- Tree serialization application
+
+**Postorder (Left-Right-Root):**
+- Recursive implementation
+- Iterative (one/two stacks)
+- Tree deletion pattern
+
+#### 1.5.4 Tree Traversals (BFS)
+**Level Order:**
+- Standard level order
+- Zigzag level order
+- Spiral traversal
+- Bottom-up level order
+- Level-wise grouping
+
+**View Patterns:**
+- Right side view
+- Left side view
+- Top view
+- Bottom view
+- Vertical order traversal
+
+#### 1.5.5 Tree Property Patterns
+**Basic Properties:**
+- Node counting (total, leaf, non-leaf)
+- Height/depth calculation
+- Diameter calculation
+- Width measurement
+
+**Structure Comparison:**
+- Identical tree check
+- Symmetric/mirror tree
+- Subtree check
+- Tree isomorphism
+
+**Transformation:**
+- Tree inversion/mirroring
+- Flattening to list
+
+#### 1.5.6 Path Patterns
+**Root-to-Leaf Paths:**
+- All paths enumeration
+- Path sum verification
+- Path sum counting
+- Sum aggregation
+
+**Any-to-Any Paths:**
+- Maximum path sum
+- Path sum between any nodes
+- Diameter calculation
+
+**Ancestor Patterns:**
+- Lowest Common Ancestor (LCA)
+- Distance between nodes
+- Kth ancestor
+- Ancestor verification
+
+#### 1.5.7 Binary Search Tree (BST)
+**BST Properties:**
+- BST definition and invariant
+- In-order gives sorted sequence
+
+**BST Operations:**
+- Search
+- Insertion
+- Deletion
+- Kth smallest/largest
+
+**BST Validation:**
+- Valid BST checking
+- Range-based validation
+
+**BST Construction:**
+- From sorted array
+- From preorder/postorder
+
+#### 1.5.8 Tree Construction
+- From traversals (inorder + preorder/postorder)
+- From parent array
+- From level order
+- Constraint-based construction
+
+#### 1.5.9 Tree Modification
+- Node deletion
+- Subtree pruning
+- Tree balancing concepts
+- Node swapping
+
+---
+
+### 1.6 HEAPS & PRIORITY QUEUES
+
+#### 1.6.1 Heap Fundamentals
+- Heap property (min-heap, max-heap)
+- Complete binary tree structure
+- Array representation
+
+#### 1.6.2 Heap Operations
+- Insert (heapify-up)
+- Extract min/max (heapify-down)
+- Build heap
+- Time complexity analysis
+
+#### 1.6.3 Priority Queue
+- Priority queue ADT
+- Implementation using heaps
+- Custom comparators
+
+#### 1.6.4 Heap Patterns
+**Top K Pattern:**
+- K largest/smallest elements
+- Kth largest/smallest element
+- Frequency-based K elements
+
+**Two Heap Pattern:**
+- Running median
+- Balanced partitions
+
+**K-way Merge:**
+- Merge K sorted lists
+- Merge K sorted arrays
+
+**Scheduling:**
+- Task scheduling
+- Meeting rooms
+- Interval problems
+
+---
+
+### 1.7 GRAPHS
+
+#### 1.7.1 Graph Fundamentals
+- Graph terminology (vertex, edge, degree)
+- Graph types (directed, undirected, weighted)
+- Graph properties (connected, cyclic, dense, sparse)
+
+#### 1.7.2 Graph Representation
+- Adjacency matrix
+- Adjacency list
+- Edge list
+- Trade-offs between representations
+
+#### 1.7.3 Depth-First Search (DFS)
+**Recursive DFS:**
+- Template and structure
+- Visited array usage
+- Time/space complexity
+
+**Iterative DFS:**
+- Stack-based implementation
+
+**DFS Applications:**
+- Path finding
+- Connected components
+- Cycle detection
+- Graph coloring
+- Parenthesis checking
+
+#### 1.7.4 Breadth-First Search (BFS)
+**Standard BFS:**
+- Queue-based implementation
+- Level-wise exploration
+- Visited array management
+
+**BFS Applications:**
+- Shortest path (unweighted)
+- Level distance
+- Minimum moves/steps
+- Word ladder pattern
+
+#### 1.7.5 Topological Sort
+**DFS-based Topological Sort:**
+- Post-order collection
+- Finishing time ordering
+
+**Kahn's Algorithm (BFS-based):**
+- In-degree calculation
+- Zero in-degree queue
+- Cycle detection
+
+**Applications:**
+- Task scheduling
+- Course prerequisites
+- Build order
+- Dependency resolution
+
+#### 1.7.6 Connected Components
+- Finding all components (DFS/BFS)
+- Component counting
+- Island problems
+- Region identification
+
+#### 1.7.7 Cycle Detection
+**Undirected Graphs:**
+- DFS with parent tracking
+- Union-Find approach
+
+**Directed Graphs:**
+- DFS with recursion stack
+- BFS with in-degree (Kahn's)
+
+#### 1.7.8 Bipartite Check
+- Two-coloring algorithm
+- BFS/DFS approach
+- Odd-cycle detection
+
+#### 1.7.9 Union-Find (Disjoint Set)
+**Basic Operations:**
+- Find with path compression
+- Union by rank/size
+- Time complexity
+
+**Applications:**
+- Connected components
+- Cycle detection
+- Minimum spanning tree (concept)
+- Dynamic connectivity
+
+---
+
+### 1.8 SORTING & SEARCHING
+
+#### 1.8.1 Comparison-Based Sorting
+**Simple Sorts O(n²):**
+- Bubble sort
+- Selection sort
+- Insertion sort
+
+**Efficient Sorts O(n log n):**
+- Merge sort (divide & conquer)
+- Quick sort (partition-based)
+- Heap sort
+
+**Sorting Properties:**
+- Stability
+- In-place vs out-of-place
+- Adaptive sorting
+
+#### 1.8.2 Non-Comparison Sorting
+- Counting sort
+- Radix sort
+- Bucket sort
+
+#### 1.8.3 Binary Search
+**Standard Binary Search:**
+- Search in sorted array
+- Recursive vs iterative
+- Edge cases
+
+**Binary Search Variants:**
+- First occurrence
+- Last occurrence
+- Count of element
+- Search insert position
+
+**Rotated Array Search:**
+- Find minimum in rotated array
+- Search in rotated sorted array
+- Rotation count
+
+**2D Binary Search:**
+- Row-wise and column-wise sorted
+- Fully sorted matrix
+
+#### 1.8.4 Binary Search on Answer
+- Finding minimum/maximum
+- Capacity/speed optimization
+- Split array problems
+- Aggressive cows pattern
+
+#### 1.8.5 Ternary Search
+- Finding maximum/minimum in unimodal
+- Time complexity analysis
+
+---
+
+### 1.9 RECURSION & BACKTRACKING
+
+#### 1.9.1 Recursion Fundamentals
+- Base case and recursive case
+- Call stack understanding
+- Recursion tree visualization
+- Time/space complexity
+
+#### 1.9.2 Recursion Patterns
+- Linear recursion
+- Tree recursion
+- Tail recursion
+- Mutual recursion
+
+#### 1.9.3 Backtracking Framework
+- Decision tree
+- Choose-explore-unchoose pattern
+- Pruning strategies
+
+#### 1.9.4 Backtracking Patterns
+**Combination Patterns:**
+- Combinations
+- Combination sum
+- Subset generation
+- Phone number combinations
+
+**Permutation Patterns:**
+- All permutations
+- Permutations with duplicates
+- Next permutation
+
+**Partition Patterns:**
+- Palindrome partitioning
+- String partitioning
+- Array partitioning
+
+**Grid Traversal:**
+- Word search
+- Path finding
+- Maze solving
+- N-Queens problem
+- Sudoku solver
+
+**Constraint Satisfaction:**
+- Graph coloring
+- Hamiltonian path
+- Knight's tour
+
+---
+
+### 1.10 DYNAMIC PROGRAMMING
+
+#### 1.10.1 DP Fundamentals
+- Optimal substructure
+- Overlapping subproblems
+- Memoization vs tabulation
+- State definition
+- Recurrence relation
+
+#### 1.10.2 1D DP Patterns
+**Linear DP:**
+- Fibonacci sequence
+- Climbing stairs
+- House robber
+- Decode ways
+- Jump game
+
+**Kadane's Pattern:**
+- Maximum subarray sum
+- Maximum product subarray
+
+#### 1.10.3 Knapsack Patterns
+**0/1 Knapsack:**
+- Classical knapsack
+- Subset sum
+- Equal sum partition
+- Target sum
+
+**Unbounded Knapsack:**
+- Coin change (ways)
+- Coin change (minimum coins)
+- Rod cutting
+- Maximum ribbon cut
+
+#### 1.10.4 Longest Common Subsequence (LCS) Pattern
+- LCS between two strings
+- Edit distance (Levenshtein)
+- Longest common substring
+- Minimum insertions/deletions
+
+#### 1.10.5 Longest Increasing Subsequence (LIS) Pattern
+- LIS O(n²) approach
+- LIS O(n log n) with binary search
+- Number of LIS
+- Russian doll envelopes
+
+#### 1.10.6 Palindrome DP
+- Longest palindromic substring
+- Longest palindromic subsequence
+- Palindrome partitioning (min cuts)
+- Count palindromic substrings
+
+#### 1.10.7 2D Grid DP
+- Unique paths
+- Minimum path sum
+- Dungeon game
+- Cherry pickup
+
+#### 1.10.8 String DP
+- Wildcard matching
+- Regular expression matching
+- Distinct subsequences
+- Interleaving strings
+
+---
+
+### 1.11 GREEDY ALGORITHMS
+
+#### 1.11.1 Greedy Fundamentals
+- Greedy choice property
+- Optimal substructure
+- When greedy works
+- Proof of correctness
+
+#### 1.11.2 Greedy Patterns
+**Interval Scheduling:**
+- Activity selection
+- Meeting rooms
+- Non-overlapping intervals
+- Minimum platforms
+
+**Array Problems:**
+- Jump game
+- Jump game II
+- Gas station
+- Candy distribution
+
+**Huffman Coding:**
+- Optimal merge pattern
+- Minimum cost computation
+
+**Fractional Knapsack:**
+- Value-to-weight ratio
+- Greedy selection
+
+---
+
+### 1.12 BIT MANIPULATION
+
+#### 1.12.1 Bit Basics
+- Binary representation
+- Bitwise operators (AND, OR, XOR, NOT)
+- Left shift, right shift
+- Arithmetic vs logical shift
+
+#### 1.12.2 Bit Manipulation Techniques
+- Setting a bit
+- Clearing a bit
+- Toggling a bit
+- Checking if bit is set
+- Isolating rightmost set bit
+
+#### 1.12.3 Bit Patterns
+**Power of Two:**
+- Check power of 2
+- Count set bits (Hamming weight)
+- Kernighan's algorithm
+
+**XOR Properties:**
+- Single number problems
+- Missing number
+- Find duplicate
+
+**Subset Generation:**
+- All subsets using bits
+- Iterating through subsets
+
+**Bit Masking:**
+- State compression
+- DP with bitmasks (introduction)
+
+---
+
+## CATEGORY 2: SYSTEM DESIGN & OOP (10-15% Weight)
+
+### 2.1 Object-Oriented Programming (OOP)
+
+#### 2.1.1 OOP Fundamentals
+- Classes and objects
+- Attributes and methods
+- Constructors and destructors
+
+#### 2.1.2 Four Pillars of OOP
+**Encapsulation:**
+- Data hiding
+- Access modifiers (public, private, protected)
+- Getters and setters
+
+**Abstraction:**
+- Abstract classes
+- Interfaces
+- Hiding implementation details
+
+**Inheritance:**
+- IS-A relationship
+- Single vs multiple inheritance
+- Method overriding
+- Super keyword
+
+**Polymorphism:**
+- Compile-time (method overloading)
+- Runtime (method overriding)
+- Dynamic dispatch
+
+#### 2.1.3 SOLID Principles
+- **S**ingle Responsibility Principle
+- **O**pen/Closed Principle
+- **L**iskov Substitution Principle
+- **I**nterface Segregation Principle
+- **D**ependency Inversion Principle
+
+#### 2.1.4 Basic Design Patterns
+**Creational:**
+- Singleton
+- Factory
+- Builder
+
+**Structural:**
+- Adapter
+- Decorator
+
+**Behavioral:**
+- Observer
+- Strategy
+
+### 2.2 Low-Level Design (LLD)
+
+#### 2.2.1 Class Design
+- Identifying entities/classes
+- Class relationships (has-a, is-a, uses-a)
+- Class diagrams (basic UML)
+
+#### 2.2.2 Common LLD Problems
+- Parking lot system
+- Library management
+- ATM system
+- Elevator system
+- Tic-tac-toe game
+- Chess game (simplified)
+- Vending machine
+- Hotel booking system
+
+### 2.3 Basic System Design Concepts
+
+#### 2.3.1 Client-Server Architecture
+- Request-response model
+- HTTP/HTTPS basics
+- REST API principles
+- Status codes
+
+#### 2.3.2 Scalability Basics
+- Vertical vs horizontal scaling
+- Load balancing (concept)
+- Stateless services
+
+#### 2.3.3 Storage Basics
+- SQL vs NoSQL (when to use)
+- ACID properties
+- Database normalization (1NF, 2NF, 3NF)
+- Indexes (why they matter)
+
+#### 2.3.4 Caching
+- What is caching
+- Cache hit/miss
+- CDN concept
+- Application-level cache
+
+#### 2.3.5 Simple Design Problems
+- URL shortener (high-level)
+- Pastebin
+- Rate limiter (concept)
+
+---
+
+## CATEGORY 3: COMPUTER SCIENCE FUNDAMENTALS (5-10% Weight)
+
+### 3.1 Operating Systems
+
+#### 3.1.1 Process Management
+- Process vs thread
+- Process states (new, ready, running, waiting, terminated)
+- Context switching
+- Process scheduling basics (FCFS, SJF, Round Robin concepts)
+
+#### 3.1.2 Concurrency
+- Multithreading basics
+- Race conditions
+- Critical section
+- Mutex and semaphores (concept)
+- Deadlock (conditions, prevention)
+
+#### 3.1.3 Memory Management
+- Virtual memory concept
+- Paging and segmentation (basics)
+- Stack vs heap memory
+
+#### 3.1.4 File Systems
+- File operations
+- Directory structure
+- File permissions (basic)
+
+### 3.2 Computer Networks
+
+#### 3.2.1 Network Layers
+- OSI model (7 layers overview)
+- TCP/IP model (4 layers)
+- Purpose of each layer
+
+#### 3.2.2 Protocols
+- TCP vs UDP
+- HTTP/HTTPS
+- DNS (Domain Name System)
+- IP addressing (IPv4 basics)
+
+#### 3.2.3 Network Concepts
+- Client-server model
+- Peer-to-peer
+- Latency and bandwidth
+- Packet switching
+
+### 3.3 Database Management Systems
+
+#### 3.3.1 Relational Databases
+- Tables, rows, columns
+- Primary key, foreign key
+- Constraints (unique, not null, check)
+
+#### 3.3.2 SQL Queries
+- SELECT statements
+- WHERE clauses
+- JOIN operations (INNER, LEFT, RIGHT, FULL)
+- GROUP BY and aggregate functions (COUNT, SUM, AVG, MAX, MIN)
+- ORDER BY
+- HAVING clause
+- Subqueries
+
+#### 3.3.3 Normalization
+- 1NF, 2NF, 3NF (definitions and purpose)
+- Functional dependencies
+- Anomalies (insertion, deletion, update)
+
+#### 3.3.4 Transactions
+- ACID properties
+- Transaction states
+- Isolation levels (basic understanding)
+
+#### 3.3.5 Indexing
+- What is an index
+- B-tree concept
+- When to use indexes
+- Trade-offs
+
+---
+
+## CATEGORY 4: PROGRAMMING LANGUAGE PROFICIENCY (5% Weight)
+
+### 4.1 Language-Specific Concepts
+
+#### 4.1.1 For Python
+- List comprehensions
+- Generators and iterators
+- Decorators
+- Lambda functions
+- *args and **kwargs
+- Exception handling
+- Collections module (defaultdict, Counter, deque)
+
+#### 4.1.2 For Java
+- Collections Framework (List, Set, Map)
+- Generics
+- Exception hierarchy
+- Streams API (basics)
+- Comparator and Comparable
+- StringBuilder vs String
+
+#### 4.1.3 For C++
+- STL containers (vector, set, map, unordered_map)
+- Iterators
+- Pointers and references
+- Memory management (new/delete)
+- Templates
+- Smart pointers (unique_ptr, shared_ptr)
+
+### 4.2 Common Concepts Across Languages
+- Pass by value vs pass by reference
+- Shallow copy vs deep copy
+- Garbage collection
+- Memory leaks
+- Time and space complexity
+
+---
+
+## CATEGORY 5: BEHAVIORAL & SOFT SKILLS (15-20% Weight)
+
+### 5.1 STAR Method
+- **S**ituation
+- **T**ask
+- **A**ction
+- **R**esult
+
+### 5.2 Common Behavioral Questions
+**Past Experience:**
+- Tell me about yourself
+- Walk me through your resume
+- Most challenging project
+- Proudest achievement
+
+**Teamwork:**
+- Team conflict resolution
+- Disagree with team member
+- Collaboration examples
+
+**Problem Solving:**
+- Handling a difficult bug
+- Dealing with ambiguity
+- Learning something new quickly
+
+**Leadership:**
+- Leading a project
+- Mentoring others
+- Taking initiative
+
+**Failure & Growth:**
+- Biggest failure and learning
+- Receiving criticism
+- Missed deadline
+
+### 5.3 Company-Specific Principles
+
+#### 5.3.1 Amazon Leadership Principles (14)
+- Customer Obsession
+- Ownership
+- Invent and Simplify
+- Are Right, A Lot
+- Learn and Be Curious
+- Hire and Develop the Best
+- Insist on the Highest Standards
+- Think Big
+- Bias for Action
+- Frugality
+- Earn Trust
+- Dive Deep
+- Have Backbone; Disagree and Commit
+- Deliver Results
+
+#### 5.3.2 Google
+- Googleyness (collaboration, adaptability)
+- General cognitive ability
+- Leadership
+- Role-related knowledge
+
+#### 5.3.3 Meta
+- Move fast
+- Be bold
+- Focus on impact
+- Be open
+- Build social value
+
+---
+
+## CATEGORY 6: PROBLEM-SOLVING & INTERVIEW SKILLS
+
+### 6.1 Problem-Solving Framework
+
+#### 6.1.1 Understand the Problem
+- Read carefully
+- Identify inputs and outputs
+- Clarify constraints
+- Ask clarifying questions
+
+#### 6.1.2 Examples & Edge Cases
+- Work through examples
+- Identify edge cases (empty, single element, large input)
+- Verify understanding
+
+#### 6.1.3 Approach
+- Think out loud
+- Discuss brute force first
+- Optimize step by step
+- Explain trade-offs
+
+#### 6.1.4 Implementation
+- Write clean code
+- Use meaningful variable names
+- Modularize (helper functions)
+- Handle edge cases
+
+#### 6.1.5 Testing
+- Dry run with examples
+- Test edge cases
+- Check for bugs
+
+#### 6.1.6 Time & Space Complexity
+- Analyze and communicate complexity
+- Discuss optimizations
+
+### 6.2 Interview Best Practices
+- Communicate throughout
+- Don't stay silent
+- It's okay to ask for hints
+- Manage your time
+- Stay calm under pressure
+- Practice on whiteboard/paper
+
+---
+
+## PREPARATION STRATEGY FOR SDE-1
+
+### Phase 1: Foundations (Weeks 1-4)
+- Master basic data structures
+- Learn fundamental algorithms
+- Understand time/space complexity
+- Practice easy problems (50-100)
+
+### Phase 2: Pattern Recognition (Weeks 5-8)
+- Identify and practice patterns
+- Focus on medium difficulty
+- Strengthen weak areas
+- Practice 100-150 problems
+
+### Phase 3: Advanced Topics (Weeks 9-10)
+- Dynamic programming deep dive
+- Graph algorithms
+- System design basics
+- Practice 50-75 medium/hard problems
+
+### Phase 4: Mock Interviews (Weeks 11-12)
+- Full-length mock interviews
+- Time-bound practice
+- Behavioral prep with STAR
+- Company-specific preparation
+
+### Recommended Problem Distribution:
+- **Easy:** 30%
+- **Medium:** 60%
+- **Hard:** 10%
+
+### Total Problems Target: 250-350 problems
+
+---
+
+## RESOURCES
+
+### Practice Platforms:
+- LeetCode
+- HackerRank
+- CodeSignal
+- InterviewBit
+
+### Books:
+- "Cracking the Coding Interview" by Gayle McDowell
+- "Elements of Programming Interviews"
+- "Introduction to Algorithms" (CLRS)
+
+### Online Courses:
+- NeetCode
+- AlgoExpert
+- Educative.io
+
+---
+
+*This syllabus provides a comprehensive roadmap. Adjust based on your timeline and target company.*
